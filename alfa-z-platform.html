@@ -1,23 +1,25 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Alfa Z Platform — кейс: учебная платформа с контролем обучения</title>
-<meta name="description" content="Подробный разбор учебной платформы Alfa Z: задача, архитектура на Next.js и PostgreSQL, роли, что внутри, что было сложно и как это делалось одним человеком с ИИ-агентами.">
+<title>Alfa Z Platform — case study: a learning platform that never loses track of a student</title>
+<meta name="description" content="A close look at the Alfa Z learning platform: the brief, the Next.js and PostgreSQL architecture, the roles, what’s inside, what was hard, and how one person built it with AI agents.">
 <meta name="theme-color" content="#FDF6F0">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://elnaradr02-pixel.github.io/alfa-z-platform.html">
+<link rel="alternate" hreflang="ru" href="https://elnaradr02-pixel.github.io/alfa-z-platform-ru.html">
+<link rel="alternate" hreflang="en" href="https://elnaradr02-pixel.github.io/alfa-z-platform.html">
 <meta property="og:type" content="article">
-<meta property="og:locale" content="ru_RU">
+<meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://elnaradr02-pixel.github.io/alfa-z-platform.html">
-<meta property="og:title" content="Alfa Z Platform — кейс Эльнары Рустамкызы">
-<meta property="og:description" content="Учебная платформа без потоков: личный график каждого ученика, ДЗ и тесты, баллы, оплаты, WhatsApp родителям. Next.js + PostgreSQL, с нуля до запуска.">
+<meta property="og:title" content="Alfa Z Platform — a case study by Elnara Rustamkyzy">
+<meta property="og:description" content="A learning platform with no cohorts: a personal schedule for every student, homework and quizzes, points, payments, WhatsApp updates for parents. Next.js + PostgreSQL, from zero to launch.">
 <meta property="og:image" content="https://elnaradr02-pixel.github.io/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700;800&family=Marck+Script&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <style>
 /* ---------- страница кейса ---------- */
@@ -123,7 +125,7 @@
 <body>
 
 <div id="preloader">
-  <div class="loader-mark">ЭР</div>
+  <div class="loader-mark">ER</div>
   <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
 </div>
 
@@ -133,47 +135,49 @@
 <canvas id="confetti-canvas"></canvas>
 
 <header id="siteHeader">
-  <a href="index.html" class="logo-mark">ЭР<span class="heart-css" style="--hs:9px"></span></a>
+  <a href="index.html" class="logo-mark">ER<span class="heart-css" style="--hs:9px"></span></a>
   <nav class="desktop-nav">
-    <a href="index.html#about">Обо мне</a>
-    <a href="index.html#works">Работы</a>
-    <a href="index.html#cases">Кейсы</a>
-    <a href="index.html#services">Услуги</a>
-    <a href="index.html#contact">Контакты</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#works">Work</a>
+    <a href="index.html#cases">Cases</a>
+    <a href="index.html#services">Services</a>
+    <a href="index.html#contact">Contact</a>
+    <a href="alfa-z-platform-ru.html" class="nav-lang" lang="ru" hreflang="ru">RU</a>
   </nav>
-  <button class="burger" id="burger" aria-label="Меню">
+  <button class="burger" id="burger" aria-label="Menu">
     <span class="heart-css burger-heart"></span>
     <span class="burger-x x1"></span>
     <span class="burger-x x2"></span>
   </button>
 </header>
 
-<div id="mobileMenu" role="dialog" aria-label="Меню сайта">
-  <button class="menu-close" id="menuClose" aria-label="Закрыть меню"><span></span><span></span></button>
-  <a href="index.html#about"><span class="heart-css" style="--hs:8px"></span>Обо мне</a>
-  <a href="index.html#works"><span class="heart-css" style="--hs:8px"></span>Работы</a>
-  <a href="index.html#cases"><span class="heart-css" style="--hs:8px"></span>Кейсы</a>
-  <a href="index.html#services"><span class="heart-css" style="--hs:8px"></span>Услуги</a>
-  <a href="index.html#contact"><span class="heart-css" style="--hs:8px"></span>Контакты</a>
-  <div class="menu-close-hint">нажми ✕ или Esc, чтобы закрыть</div>
+<div id="mobileMenu" role="dialog" aria-label="Site menu">
+  <button class="menu-close" id="menuClose" aria-label="Close menu"><span></span><span></span></button>
+  <a href="index.html#about"><span class="heart-css" style="--hs:8px"></span>About</a>
+  <a href="index.html#works"><span class="heart-css" style="--hs:8px"></span>Work</a>
+  <a href="index.html#cases"><span class="heart-css" style="--hs:8px"></span>Cases</a>
+  <a href="index.html#services"><span class="heart-css" style="--hs:8px"></span>Services</a>
+  <a href="index.html#contact"><span class="heart-css" style="--hs:8px"></span>Contact</a>
+  <a href="alfa-z-platform-ru.html" class="nav-lang" lang="ru" hreflang="ru">RU · Русская версия</a>
+  <div class="menu-close-hint">press ✕ or Esc to close</div>
 </div>
 
 <!-- ================= HERO ================= -->
 <section class="case-hero">
-  <a href="index.html#works" class="back-link reveal">← Ко всем работам</a>
-  <div class="case-kicker reveal">Кейс · учебная платформа · 2026</div>
-  <h1 class="case-title reveal">Alfa Z Platform: <em>учебная платформа</em> с контролем обучения</h1>
-  <p class="case-lede reveal">Школа программирования для подростков 12–17 лет продаёт занятия без потоков: каждый ученик стартует в свой день. Платформа ведёт его по личному графику, считает отставание, принимает ДЗ и тесты, начисляет баллы, следит за оплатой и пишет родителю в WhatsApp. Спроектирована и собрана с нуля одним человеком с ИИ-агентами; уже используется школой.</p>
+  <a href="index.html#works" class="back-link reveal">← Back to all work</a>
+  <div class="case-kicker reveal">Case study · learning platform · 2026</div>
+  <h1 class="case-title reveal">Alfa Z Platform: a <em>learning platform</em> that never loses track of a student</h1>
+  <p class="case-lede reveal">A coding school for teens aged 12–17 sells classes with no cohorts: every student starts on their own day. The platform walks each of them through a personal schedule, works out how far behind they are, takes in homework and quizzes, awards points, keeps an eye on payments and messages the parent on WhatsApp. Designed and built from scratch by one person with AI agents, and already in use at the school.</p>
   <div class="kpi-row reveal">
-    <div class="kpi"><b>4</b><span>роли и матрица доступа</span></div>
-    <div class="kpi"><b>95</b><span>моделей в базе данных</span></div>
-    <div class="kpi"><b>11</b><span>фоновых задач</span></div>
-    <div class="kpi"><b>490+</b><span>файлов с тестами</span></div>
-    <div class="kpi"><b>RU / KZ</b><span>интерфейс и курсы</span></div>
+    <div class="kpi"><b>4</b><span>roles and an access matrix</span></div>
+    <div class="kpi"><b>95</b><span>database models</span></div>
+    <div class="kpi"><b>11</b><span>background jobs</span></div>
+    <div class="kpi"><b>490+</b><span>test files</span></div>
+    <div class="kpi"><b>RU / KZ</b><span>interface and courses</span></div>
   </div>
   <div class="case-cta reveal">
-    <a href="https://platformalfa-z.kz/" class="btn btn-primary" target="_blank" rel="noopener">Открыть платформу ↗</a>
-    <a href="#arch" class="btn btn-ghost">Архитектура ↓</a>
+    <a href="https://platformalfa-z.kz/" class="btn btn-primary" target="_blank" rel="noopener">Open the platform ↗</a>
+    <a href="#arch" class="btn btn-ghost">Architecture ↓</a>
   </div>
 </section>
 
@@ -181,139 +185,139 @@
 <section id="shots" style="padding-top:40px;">
   <div class="blob-soft" style="width:240px;height:240px;background:var(--blush);top:0;right:-60px;"></div>
   <div class="shots">
-    <figure class="shot reveal"><div class="feat-win-bar"><i></i><i></i><i></i></div><img src="img/platform-courses.jpg" srcset="img/platform-courses-sm.jpg 900w, img/platform-courses.jpg 1800w" sizes="(max-width:640px) 92vw, (max-width:920px) 46vw, 400px" alt="Кабинет администратора: конструктор курсов" loading="lazy" width="1800" height="1012"><figcaption>Админ · конструктор курсов: этапы, уроки, публикация, RU и KZ-версии курсов</figcaption></figure>
-    <figure class="shot reveal"><div class="feat-win-bar"><i></i><i></i><i></i></div><img src="img/platform-certificates.jpg" srcset="img/platform-certificates-sm.jpg 900w, img/platform-certificates.jpg 1800w" sizes="(max-width:640px) 92vw, (max-width:920px) 46vw, 400px" alt="Кабинет администратора: сертификаты" loading="lazy" width="1800" height="1012"><figcaption>Админ · сертификаты с публичной страницей проверки и отзывом</figcaption></figure>
-    <figure class="shot reveal"><div class="feat-win-bar"><i></i><i></i><i></i></div><img src="img/platform-login.jpg" srcset="img/platform-login-sm.jpg 900w, img/platform-login.jpg 1800w" sizes="(max-width:640px) 92vw, (max-width:920px) 46vw, 400px" alt="Вход в платформу Alfa Z" loading="lazy" width="1800" height="1125"><figcaption>Вход: email или телефон, RU / KK, светлая и тёмная тема</figcaption></figure>
-    <figure class="shot reveal"><div class="feat-win-bar"><i></i><i></i><i></i></div><img src="img/platform-lesson.jpg" srcset="img/platform-lesson-sm.jpg 900w, img/platform-lesson.jpg 1800w" sizes="(max-width:640px) 92vw, (max-width:920px) 46vw, 400px" alt="Урок по SQL внутри платформы" loading="lazy" width="1800" height="1125"><figcaption>Урок бэкенд-курса: SQL, живые блоки, самопроверка</figcaption></figure>
-    <figure class="shot reveal"><div class="feat-win-bar"><i></i><i></i><i></i></div><img src="img/platform-lesson-2.jpg" srcset="img/platform-lesson-2-sm.jpg 900w, img/platform-lesson-2.jpg 1800w" sizes="(max-width:640px) 92vw, (max-width:920px) 46vw, 400px" alt="Урок курса CS50 внутри платформы" loading="lazy" width="1800" height="1125"><figcaption>Урок курса CS50: своя палитра и форма у каждого урока</figcaption></figure>
-    <figure class="shot reveal"><div class="feat-win-bar"><i></i><i></i><i></i></div><img src="img/demo-alfa-z-editor.jpg" srcset="img/demo-alfa-z-editor-sm.jpg 900w, img/demo-alfa-z-editor.jpg 1800w" sizes="(max-width:640px) 92vw, (max-width:920px) 46vw, 400px" alt="Пробный урок Alfa Z — отдельное веб-приложение" loading="lazy" width="1800" height="1125"><figcaption>Пробный урок: отдельное веб-приложение экосистемы школы</figcaption></figure>
+    <figure class="shot reveal"><div class="feat-win-bar"><i></i><i></i><i></i></div><img src="img/platform-admin-courses.jpg" srcset="img/platform-admin-courses-sm.jpg 900w, img/platform-admin-courses.jpg 1800w" sizes="(max-width:640px) 92vw, (max-width:920px) 46vw, 400px" alt="Admin dashboard: courses" loading="lazy" width="1800" height="1125"><figcaption>Admin · courses: stages, lessons, publishing, Russian and Kazakh versions</figcaption></figure>
+    <figure class="shot reveal"><div class="feat-win-bar"><i></i><i></i><i></i></div><img src="img/platform-admin-certificates.jpg" srcset="img/platform-admin-certificates-sm.jpg 900w, img/platform-admin-certificates.jpg 1800w" sizes="(max-width:640px) 92vw, (max-width:920px) 46vw, 400px" alt="Admin dashboard: certificates" loading="lazy" width="1800" height="1125"><figcaption>Admin · certificates with a public verification page and revocation</figcaption></figure>
+    <figure class="shot reveal"><div class="feat-win-bar"><i></i><i></i><i></i></div><img src="img/platform-signin.jpg" srcset="img/platform-signin-sm.jpg 900w, img/platform-signin.jpg 1800w" sizes="(max-width:640px) 92vw, (max-width:920px) 46vw, 400px" alt="Sign-in screen of the Alfa Z platform" loading="lazy" width="1800" height="1125"><figcaption>Sign-in: email or phone, RU / KK, light and dark glass</figcaption></figure>
+    <figure class="shot reveal"><div class="feat-win-bar"><i></i><i></i><i></i></div><img src="img/platform-course-map.jpg" srcset="img/platform-course-map-sm.jpg 900w, img/platform-course-map.jpg 1800w" sizes="(max-width:640px) 92vw, (max-width:920px) 46vw, 400px" alt="Student course map" loading="lazy" width="1800" height="1125"><figcaption>Student · course map: a path through stages, “Continue lesson”, homework under review</figcaption></figure>
+    <figure class="shot reveal"><div class="feat-win-bar"><i></i><i></i><i></i></div><img src="img/platform-curator-today.jpg" srcset="img/platform-curator-today-sm.jpg 900w, img/platform-curator-today.jpg 1800w" sizes="(max-width:640px) 92vw, (max-width:920px) 46vw, 400px" alt="Curator dashboard: the Today screen" loading="lazy" width="1800" height="1125"><figcaption>Curator · Today: who to call, who is falling behind, who owes</figcaption></figure>
+    <figure class="shot reveal"><div class="feat-win-bar"><i></i><i></i><i></i></div><img src="img/demo-alfa-z-editor.jpg" srcset="img/demo-alfa-z-editor-sm.jpg 900w, img/demo-alfa-z-editor.jpg 1800w" sizes="(max-width:640px) 92vw, (max-width:920px) 46vw, 400px" alt="Alfa Z trial lesson — a separate web app" loading="lazy" width="1800" height="1125"><figcaption>Trial lesson: a separate web app in the school’s ecosystem</figcaption></figure>
   </div>
-  <p class="shots-note reveal">Кабинеты ученика и куратора — за авторизацией: показываю их на созвоне.</p>
+  <p class="shots-note reveal">The student and curator dashboards live behind a login, so I show them on a call.</p>
 </section>
 
 <!-- ================= ЗАДАЧА ================= -->
 <section id="task">
   <div class="blob-soft" style="width:220px;height:220px;background:var(--sand);bottom:0;left:-70px;animation-delay:-6s;"></div>
-  <div class="eyebrow reveal">Задача</div>
-  <h2 class="section-title reveal">Не витрина с видео, а <em>контроль обучения</em></h2>
-  <p class="section-sub reveal">Формат школы: записанные видеоуроки плюс две живые встречи в неделю в Discord. Набор <b>без потоков</b> — ребёнок начинает сразу после покупки. Прогресс индивидуальный: в одной группе ученики могут быть на 3-м и на 20-м уроке. Масштаб 200–1000 учеников до 18 лет, курсы параллельно на русском и казахском, простой учёт оплат без эквайринга.</p>
+  <div class="eyebrow reveal">The brief</div>
+  <h2 class="section-title reveal">Not a shelf of videos, but <em>learning under control</em></h2>
+  <p class="section-sub reveal">The school’s format: recorded video lessons plus two live meetups a week on Discord. Enrollment runs <b>with no cohorts</b> — a kid starts right after purchase. Progress is individual: in the same group, one student can be on lesson 3 and another on lesson 20. The scale: 200–1000 students under 18, courses running in parallel in Russian and Kazakh, and simple payment tracking with no card acquiring.</p>
   <div class="model-grid">
     <div class="model-card reveal">
-      <h3>Что не умеют готовые LMS</h3>
-      <p>Считать личный график от даты старта каждого ученика и замечать, что он «встал», когда сравнивать не с кем. Знать про куратора, паузы, абонемент на занятия и родителя, которому надо написать в мессенджер.</p>
+      <h3>What off-the-shelf LMSs can’t do</h3>
+      <p>Build a personal schedule from each student’s own start date and notice they’ve “stalled” when there’s nobody to compare them with. Know about the curator, pauses, a class pass and the parent who needs a message in a messenger app.</p>
     </div>
     <div class="model-card accent reveal">
-      <h3>Главное архитектурное решение</h3>
-      <p><b>Запись на курс (Enrollment) — центральная сущность вместо потока.</b> Прогресс, ДЗ, посещаемость, оплата, стрик, лидерборд, паузы и сертификат привязаны к записи, а не к ученику. Один ребёнок на двух курсах — два независимых графика и два кошелька.</p>
+      <h3>The key architectural decision</h3>
+      <p><b>The course enrollment (Enrollment) replaces the cohort as the central entity.</b> Progress, homework, attendance, payment, streak, leaderboard, pauses and the certificate are tied to the enrollment, not to the student. One kid on two courses means two independent schedules and two wallets.</p>
     </div>
     <div class="model-card reveal">
-      <h3>Метрика, которой нет в потоке</h3>
-      <p>Отставание от личного графика: «по дате старта должен быть на уроке 12, фактически на 7-м». Это главный сигнал риска для куратора, и система обязана считать его сама.</p>
+      <h3>A metric cohorts simply don’t have</h3>
+      <p>Lag behind the personal schedule: “going by the start date they should be on lesson 12, in reality they’re on lesson 7.” It’s the curator’s main risk signal, and the system has to calculate it on its own.</p>
     </div>
     <div class="model-card reveal">
-      <h3>Принятые правила игры</h3>
-      <p>Мягкие дедлайны ДЗ (сдать можно, но за меньше баллов). Рейтинг за месяц с обнулением. Долг по оплате — льготный период, предупреждения родителю, потом блокировка. Абонемент продаёт восемь занятий, а не восемь дат.</p>
+      <h3>The rules of the game we agreed on</h3>
+      <p>Soft homework deadlines (you can still hand it in, just for fewer points). A monthly ranking that resets to zero. Payment debt means a grace period, warnings to the parent, then a block. A class pass sells eight classes, not eight dates.</p>
     </div>
   </div>
 </section>
 
 <!-- ================= РОЛИ ================= -->
 <section id="roles">
-  <div class="eyebrow reveal">Роли</div>
-  <h2 class="section-title reveal">Четыре кабинета, <em>одна</em> правда</h2>
-  <p class="section-sub reveal">Роли множественные: один человек может совмещать. Каждая строка матрицы доступа проверяется на сервере, а не скрывается кнопкой в интерфейсе.</p>
+  <div class="eyebrow reveal">Roles</div>
+  <h2 class="section-title reveal">Four dashboards, <em>one</em> source of truth</h2>
+  <p class="section-sub reveal">Roles stack: one person can wear several hats. Every row of the access matrix is checked on the server, not just tucked away behind a hidden button in the UI.</p>
   <div class="role-grid">
-    <div class="role-card reveal"><div class="role-icon">🎒</div><h3>Ученик</h3><ul><li>Уроки по личному графику</li><li>ДЗ, тесты, разбор ошибок</li><li>Баллы, стрик, лидерборд группы</li><li>Своя посещаемость и оплаты</li><li>Сертификат по итогам курса</li></ul></div>
-    <div class="role-card reveal"><div class="role-icon">🧑‍🏫</div><h3>Преподаватель</h3><ul><li>Проверка ДЗ своей группы</li><li>Отметка посещаемости встреч</li><li>Объявления и вопросы к встрече</li><li>Отчёты по своим группам</li><li>Внутренние баллы за работу</li></ul></div>
-    <div class="role-card reveal"><div class="role-icon">🧭</div><h3>Куратор</h3><ul><li>Риск-флаги и отставание</li><li>Заметки, касания, данные родителя</li><li>Отчёт родителю и эскалация</li><li>Паузы графика, снятие блокировки</li><li>Запись на курс</li></ul></div>
-    <div class="role-card reveal"><div class="role-icon">🛠️</div><h3>Админ</h3><ul><li>Курсы, уроки, тесты, банк вопросов</li><li>Оплаты, тарифы, дата старта</li><li>Правила начисления баллов</li><li>Реестр доступов и аудит-лог</li><li>Вход от имени: только чтение, 30 минут, с журналом</li></ul></div>
+    <div class="role-card reveal"><div class="role-icon">🎒</div><h3>Student</h3><ul><li>Lessons on a personal schedule</li><li>Homework, quizzes, mistake reviews</li><li>Points, streak, group leaderboard</li><li>Their own attendance and payments</li><li>A certificate at the end of the course</li></ul></div>
+    <div class="role-card reveal"><div class="role-icon">🧑‍🏫</div><h3>Teacher</h3><ul><li>Grading their group’s homework</li><li>Taking attendance at meetups</li><li>Announcements and questions for the meetup</li><li>Reports on their groups</li><li>Internal points for their work</li></ul></div>
+    <div class="role-card reveal"><div class="role-icon">🧭</div><h3>Curator</h3><ul><li>Risk flags and lag</li><li>Notes, touchpoints, parent details</li><li>Parent reports and escalation</li><li>Schedule pauses, lifting a block</li><li>Course enrollment</li></ul></div>
+    <div class="role-card reveal"><div class="role-icon">🛠️</div><h3>Admin</h3><ul><li>Courses, lessons, quizzes, question bank</li><li>Payments, plans, start date</li><li>Point-awarding rules</li><li>Access registry and audit log</li><li>Log in as a user: read-only, 30 minutes, logged</li></ul></div>
   </div>
 </section>
 
 <!-- ================= ЧТО ВНУТРИ ================= -->
 <section id="features">
   <div class="blob-soft" style="width:260px;height:260px;background:var(--blush);top:10%;right:-80px;animation-delay:-4s;"></div>
-  <div class="eyebrow reveal">Что внутри</div>
-  <h2 class="section-title reveal">Функции, которые <em>работают</em> каждый день</h2>
+  <div class="eyebrow reveal">What’s inside</div>
+  <h2 class="section-title reveal">Features that <em>clock in</em> every day</h2>
   <div class="feature-grid">
-    <div class="feature reveal"><h4><span>📅</span>Личный график</h4><p>Урок «день 14» открывается на 14-й день обучения конкретного ученика. Заморозка и блокировка ставят график на паузу, а не копят просрочки.</p></div>
-    <div class="feature reveal"><h4><span>📉</span>Отставание и риск-флаги</h4><p>Семь правил расчёта, дни пауз вычитаются ровно один раз и показываются куратору. Красный флаг — только при двух незавершённых уроках подряд.</p></div>
-    <div class="feature reveal"><h4><span>📝</span>ДЗ с мягкими дедлайнами</h4><p>Сдать можно позже, но за меньше баллов. Баллы — база плюс модификаторы, рецензия преподавателя с оценкой «понятно?» от ученика.</p></div>
-    <div class="feature reveal"><h4><span>🧪</span>Тесты и банк вопросов</h4><p>Пять типов вопросов, перемешивание по сиду, серверное время попытки. В зачёт идёт лучшая попытка, а не последняя. Ключи ответов физически не попадают на экран прохождения.</p></div>
-    <div class="feature reveal"><h4><span>🏆</span>Баллы, стрики, лидерборд</h4><p>Месячный рейтинг группы с обнулением и общий счёт отдельно. У недели три исхода: набрал, пропустил, нейтрально — каникулы не обнуляют стрик всей школе.</p></div>
-    <div class="feature reveal"><h4><span>💳</span>Оплаты и доступ</h4><p>Пять состояний платежа: оплачено, скоро, льгота, просрочка, блокировка. Долг по одному курсу не закрывает оплаченный другой. Абонемент считается занятиями.</p></div>
-    <div class="feature reveal"><h4><span>💬</span>Родителю в WhatsApp</h4><p>Отчёты по итогам месяца, предупреждения об оплате и лестница эскалации через Wazzup. Кабинета у родителя нет, и он ему не нужен.</p></div>
-    <div class="feature reveal"><h4><span>🔔</span>Уведомления</h4><p>Письма через Resend с очередью, Web Push в PWA на телефоне, объявления по школе, группе или своим ученикам, ежедневные напоминания.</p></div>
-    <div class="feature reveal"><h4><span>🧩</span>Редактор уроков и 43 мини-игры</h4><p>Урок — один блок HTML/CSS/JS в редакторе CodeMirror, рендер в песочнице. Генератор собирает оформление из сценария: палитра от номера урока, четыре формы шапки.</p></div>
-    <div class="feature reveal"><h4><span>🎓</span>Сертификаты</h4><p>Шаблоны у админа, выдача по итогам курса фоновой задачей, публичная страница проверки подлинности.</p></div>
-    <div class="feature reveal"><h4><span>🌐</span>RU / KZ</h4><p>Интерфейс двуязычный, казахские курсы существуют параллельно русским: переводится текст, а номера уроков и дедлайны общие.</p></div>
-    <div class="feature reveal"><h4><span>🧾</span>Аудит и удаление</h4><p>Каждое админское действие в журнале. Ученик никогда не стирается физически, согласие на обработку данных хранится с датой и версией текста.</p></div>
+    <div class="feature reveal"><h4><span>📅</span>Personal schedule</h4><p>The “day 14” lesson opens on day 14 of that particular student’s learning. A freeze or a block pauses the schedule instead of piling up overdue work.</p></div>
+    <div class="feature reveal"><h4><span>📉</span>Lag and risk flags</h4><p>Seven calculation rules; pause days are subtracted exactly once and shown to the curator. A red flag goes up only after two unfinished lessons in a row.</p></div>
+    <div class="feature reveal"><h4><span>📝</span>Homework with soft deadlines</h4><p>You can hand it in late, just for fewer points. Points are a base plus modifiers, and the teacher’s review gets a “did that make sense?” rating from the student.</p></div>
+    <div class="feature reveal"><h4><span>🧪</span>Quizzes and a question bank</h4><p>Five question types, seed-based shuffling, server-side attempt timing. The best attempt counts, not the last one. Answer keys physically never reach the quiz-taking screen.</p></div>
+    <div class="feature reveal"><h4><span>🏆</span>Points, streaks, leaderboard</h4><p>A monthly group ranking that resets, with the all-time score kept separately. A week has three outcomes: scored, missed, neutral — so school holidays don’t wipe out the whole school’s streaks.</p></div>
+    <div class="feature reveal"><h4><span>💳</span>Payments and access</h4><p>Five payment states: paid, due soon, grace period, overdue, blocked. Debt on one course doesn’t lock another course that’s paid up. A class pass is counted in classes.</p></div>
+    <div class="feature reveal"><h4><span>💬</span>Parents on WhatsApp</h4><p>End-of-month reports, payment warnings and an escalation ladder via Wazzup. Parents don’t get a dashboard, and they don’t need one.</p></div>
+    <div class="feature reveal"><h4><span>🔔</span>Notifications</h4><p>Email through Resend with a queue, Web Push from the PWA on the phone, announcements to the whole school, a group or your own students, daily reminders.</p></div>
+    <div class="feature reveal"><h4><span>🧩</span>Lesson editor and 43 mini-games</h4><p>A lesson is a single HTML/CSS/JS block in a CodeMirror editor, rendered in a sandbox. A generator builds the design from a lesson scenario: a palette derived from the lesson number, four header shapes.</p></div>
+    <div class="feature reveal"><h4><span>🎓</span>Certificates</h4><p>Templates live with the admin, certificates are issued at the end of the course by a background job, and a public page lets anyone check they’re genuine.</p></div>
+    <div class="feature reveal"><h4><span>🌐</span>RU / KZ</h4><p>The interface is bilingual, and Kazakh courses run in parallel with the Russian ones: the text gets translated, while lesson numbers and deadlines are shared.</p></div>
+    <div class="feature reveal"><h4><span>🧾</span>Audit and deletion</h4><p>Every admin action goes into the log. A student is never physically erased, and consent to data processing is stored with the date and the version of the text.</p></div>
   </div>
 </section>
 
 <!-- ================= АРХИТЕКТУРА ================= -->
 <section id="arch">
   <div class="blob-soft" style="width:240px;height:240px;background:var(--sand);bottom:5%;left:-60px;animation-delay:-9s;"></div>
-  <div class="eyebrow reveal">Архитектура</div>
-  <h2 class="section-title reveal">Как это <em>устроено</em></h2>
-  <p class="section-sub reveal">Стек зафиксирован в правилах проекта, новые зависимости добавляются только если задачу нельзя закрыть тем, что есть. Все расчёты живут чистыми функциями в домене и покрыты тестами до появления в интерфейсе.</p>
+  <div class="eyebrow reveal">Architecture</div>
+  <h2 class="section-title reveal">How it’s <em>wired</em></h2>
+  <p class="section-sub reveal">The stack is pinned down in the project rules, and a new dependency only gets in when the job can’t be done with what’s already there. Every calculation lives as a pure function in the domain layer and is covered by tests before it ever reaches the UI.</p>
   <div class="arch reveal">
-    <div class="arch-row"><div class="arch-box rose"><b>Браузер и телефон · PWA</b><span>Ученик · Преподаватель · Куратор · Админ. Интерфейс на Tailwind + shadcn/ui, цвета только через токены, тёмная тема.</span></div></div>
+    <div class="arch-row"><div class="arch-box rose"><b>Browser and phone · PWA</b><span>Student · Teacher · Curator · Admin. UI built on Tailwind + shadcn/ui, colors only through tokens, dark theme.</span></div></div>
     <div class="arch-arrow">↓</div>
     <div class="arch-row c2">
-      <div class="arch-box dark"><b>Next.js 15 · App Router · TypeScript strict</b><span>Серверные действия и API, Auth.js (email или телефон, приглашения, сброс пароля), next-intl, Zod-схемы, матрица доступа на сервере.</span></div>
-      <div class="arch-box dark"><b>Worker · pg-boss</b><span>11 фоновых задач: закрытие месяца, оплаты, риск-скоринг, отчёты и эскалация родителям, недельные баллы, сертификаты, очередь писем и уведомлений.</span></div>
+      <div class="arch-box dark"><b>Next.js 15 · App Router · TypeScript strict</b><span>Server actions and API, Auth.js (email or phone, invitations, password reset), next-intl, Zod schemas, a server-side access matrix.</span></div>
+      <div class="arch-box dark"><b>Worker · pg-boss</b><span>11 background jobs: month-end close, payments, risk scoring, reports and escalation to parents, weekly points, certificates, the email and notification queue.</span></div>
     </div>
     <div class="arch-arrow">↓</div>
     <div class="arch-row c3">
-      <div class="arch-box"><b>PostgreSQL · Prisma</b><span>95 моделей, 37 миграций. Деньги только Decimal, в расчётах целые тиыны. Время в UTC, бизнес-логика по Asia/Almaty.</span></div>
-      <div class="arch-box"><b>Файлы и видео</b><span>Сданные работы на диске сервера или в Cloudflare R2 по подписанным ссылкам. Видео — YouTube IFrame API с процентом досмотра.</span></div>
-      <div class="arch-box"><b>Внешние сервисы</b><span>Resend (письма), Web Push, Wazzup (WhatsApp родителям), Sentry с первого дня.</span></div>
+      <div class="arch-box"><b>PostgreSQL · Prisma</b><span>95 models, 37 migrations. Money is Decimal only, and calculations run in whole tiyn. Time is stored in UTC, business logic runs on Asia/Almaty.</span></div>
+      <div class="arch-box"><b>Files and video</b><span>Submitted work sits on the server’s disk or in Cloudflare R2 behind signed links. Video runs on the YouTube IFrame API, tracking the percentage watched.</span></div>
+      <div class="arch-box"><b>External services</b><span>Resend (email), Web Push, Wazzup (WhatsApp for parents), Sentry from day one.</span></div>
     </div>
     <div class="arch-arrow">↓</div>
-    <div class="arch-row"><div class="arch-box"><b>Деплой · GitHub Actions → образ → Coolify на VPS (Docker)</b><span>Сервер образы только забирает. Приложение наружу не торчит, только через прокси. Скрипт бэкапов с проверкой восстановления, инструкция запуска написана для человека, а не для разработчика.</span></div></div>
+    <div class="arch-row"><div class="arch-box"><b>Deploy · GitHub Actions → image → Coolify on a VPS (Docker)</b><span>The server only pulls images. The app never faces the outside world directly, only through a proxy. A backup script with a restore check, and a launch guide written for a human, not a developer.</span></div></div>
   </div>
 </section>
 
 <!-- ================= ЧТО БЫЛО СЛОЖНО ================= -->
 <section id="hard">
   <div class="blob-soft" style="width:240px;height:240px;background:var(--blush);top:0;right:5%;animation-delay:-5s;"></div>
-  <div class="eyebrow reveal">Что было сложно</div>
-  <h2 class="section-title reveal">Ловушки, которые <em>не видно</em> в ТЗ</h2>
+  <div class="eyebrow reveal">What was hard</div>
+  <h2 class="section-title reveal">Traps that <em>don’t show up</em> in the spec</h2>
   <div class="hard-list">
     <article class="hard-card reveal">
-      <div class="hard-head"><span class="case-num">01</span><h3>Паузы пересекаются, и отставание считалось бы дважды</h3></div>
+      <div class="hard-head"><span class="case-num">01</span><h3>Pauses overlap, and lag would get counted twice</h3></div>
       <div class="hard-cols">
-        <div><span class="case-label problem">Ловушка</span><p>Ученик бывает одновременно заморожен и заблокирован за долг. Если сложить длины пауз, дата открытия урока уедет вдвое дальше. А если вычесть паузы и при расчёте даты, и при расчёте отставания, отставание уполовинится.</p></div>
-        <div><span class="case-label solution">Как решено</span><p>Открытая пауза допускается одна на причину, а в расчёт идёт длина объединения интервалов. Дни пауз вычитаются ровно один раз, число вычтенных дней показывается куратору, иначе цифре перестают верить.</p></div>
+        <div><span class="case-label problem">The trap</span><p>A student can be frozen and blocked for debt at the same time. Add up the pause lengths and the lesson’s unlock date drifts twice as far. Subtract the pauses both when calculating the date and when calculating lag, and the lag gets cut in half.</p></div>
+        <div><span class="case-label solution">The fix</span><p>Only one open pause is allowed per reason, and the calculation uses the length of the union of the intervals. Pause days are subtracted exactly once, and the number of subtracted days is shown to the curator — otherwise people stop trusting the number.</p></div>
       </div>
     </article>
     <article class="hard-card reveal">
-      <div class="hard-head"><span class="case-num">02</span><h3>Долг по оплате не должен наказывать ребёнка дважды</h3></div>
+      <div class="hard-head"><span class="case-num">02</span><h3>Payment debt shouldn’t punish a kid twice</h3></div>
       <div class="hard-cols">
-        <div><span class="case-label problem">Ловушка</span><p>Отключили за долг, семья оплатила, ученик вернулся к просроченным дедлайнам и красной плашке «отстаёте на 30 дней». За долг родителя ребёнок не отвечает.</p></div>
-        <div><span class="case-label solution">Как решено</span><p>Блокировка — не статус, а вычисляемое состояние, и в той же транзакции она ставит график на паузу. Абонемент считается занятиями: прогул занятие не сжигает, справка снимает отработку.</p></div>
+        <div><span class="case-label problem">The trap</span><p>Access gets cut off for debt, the family pays, and the student comes back to missed deadlines and a red banner saying “you’re 30 days behind.” A child isn’t responsible for a parent’s debt.</p></div>
+        <div><span class="case-label solution">The fix</span><p>A block isn’t a status but a computed state, and in the same transaction it pauses the schedule. A class pass is counted in classes: skipping doesn’t burn a class, and a doctor’s note waives the make-up session.</p></div>
       </div>
     </article>
     <article class="hard-card reveal">
-      <div class="hard-head"><span class="case-num">03</span><h3>Опечатка в вопросе теста и уже сданные попытки</h3></div>
+      <div class="hard-head"><span class="case-num">03</span><h3>A typo in a quiz question, and attempts already submitted</h3></div>
       <div class="hard-cols">
-        <div><span class="case-label problem">Ловушка</span><p>Исправили ключ ответа — и сотня прошлых попыток молча поменяла вердикт. У кого-то «не сдан» и «попыток не осталось» одновременно, дедлайн два месяца назад, эскалация родителю.</p></div>
-        <div><span class="case-label solution">Как решено</span><p>Правка создаёт заявку на пересчёт, применяет её только админ. Баллы меняются сторно плюс новое начисление, ученику уходит «было / стало», при понижении вердикта — новая попытка и новый срок. Пересчёт не наказывает: ошибку сделала платформа.</p></div>
+        <div><span class="case-label problem">The trap</span><p>Someone fixes an answer key, and a hundred past attempts quietly change their verdict. Somebody ends up with “failed” and “no attempts left” at the same time, a deadline two months back, and an escalation to the parent.</p></div>
+        <div><span class="case-label solution">The fix</span><p>An edit creates a recalculation request, and only an admin can apply it. Points change through a reversal plus a fresh award, the student gets a “before / after,” and if the verdict goes down, they get a new attempt and a new deadline. Recalculation never punishes: the mistake was the platform’s.</p></div>
       </div>
     </article>
     <article class="hard-card reveal">
-      <div class="hard-head"><span class="case-num">04</span><h3>Уроки — это чужой HTML, а в сессии данные детей</h3></div>
+      <div class="hard-head"><span class="case-num">04</span><h3>Lessons are someone else’s HTML, and the session holds children’s data</h3></div>
       <div class="hard-cols">
-        <div><span class="case-label problem">Ловушка</span><p>Урок пишется как свободный HTML/CSS/JS. Вставить его в страницу напрямую — открытая XSS-дыра рядом с персональными данными несовершеннолетних.</p></div>
-        <div><span class="case-label solution">Как решено</span><p>Урок рендерится в sandbox-iframe с отдельного роута без сессии и без allow-same-origin, ссылка на кадр подписана HMAC-токеном на 30 минут, CSP запрещает отправлять что-либо наружу. Загрузки проверяются по магическим байтам, SVG отвергается.</p></div>
+        <div><span class="case-label problem">The trap</span><p>A lesson is written as free-form HTML/CSS/JS. Dropping it straight into the page means an open XSS hole right next to minors’ personal data.</p></div>
+        <div><span class="case-label solution">The fix</span><p>The lesson renders in a sandboxed iframe from a separate route, with no session and no allow-same-origin; the frame link is signed with an HMAC token valid for 30 minutes, and the CSP forbids sending anything out. Uploads are checked by magic bytes, and SVG gets turned away.</p></div>
       </div>
     </article>
     <article class="hard-card reveal">
-      <div class="hard-head"><span class="case-num">05</span><h3>Двести уроков без ручной вёрстки и без ощущения «один урок, перекрашенный двенадцать раз»</h3></div>
+      <div class="hard-head"><span class="case-num">05</span><h3>Two hundred lessons with no hand-coded layouts, and no “one lesson repainted twelve times” feeling</h3></div>
       <div class="hard-cols">
-        <div><span class="case-label problem">Ловушка</span><p>Верстать каждый урок руками — месяцы работы, а правка оформления превращается в правку двухсот файлов. Одна палитра на все уроки утомляет за неделю.</p></div>
-        <div><span class="case-label solution">Как решено</span><p>Генератор собирает урок из сценария: автор описывает смысл, а не вёрстку. Палитра считается от номера урока, у урока два цвета и одна из четырёх форм, сочетание повторяется только через 48 уроков. Контраст текста считается автоматически и проверяется тестом.</p></div>
+        <div><span class="case-label problem">The trap</span><p>Hand-coding every lesson means months of work, and a design tweak turns into editing two hundred files. One palette for every lesson gets tiresome within a week.</p></div>
+        <div><span class="case-label solution">The fix</span><p>A generator builds each lesson from a scenario: the author describes the meaning, not the layout. The palette is derived from the lesson number; each lesson gets two colors and one of four shapes, and a combination only repeats after 48 lessons. Text contrast is calculated automatically and checked by a test.</p></div>
       </div>
     </article>
   </div>
@@ -321,23 +325,23 @@
 
 <!-- ================= КАК ДЕЛАЛОСЬ ================= -->
 <section id="process">
-  <div class="eyebrow reveal">Как это делалось</div>
-  <h2 class="section-title reveal">Один человек, ИИ-агенты и <em>правила</em></h2>
+  <div class="eyebrow reveal">How it was made</div>
+  <h2 class="section-title reveal">One person, AI agents and <em>house rules</em></h2>
   <div class="timeline">
-    <div class="tl-step reveal"><div class="tl-num">01 · июль</div><h4>Техническое задание</h4><p>План продукта на 130 КБ: модель работы школы, все расчёты, матрица доступа. Главное решение — «потоков нет» — принято здесь.</p></div>
-    <div class="tl-step reveal"><div class="tl-num">02 · август</div><h4>Правила для агентов</h4><p>Файл правил проекта: стек, структура папок, что нельзя писать «на глаз», безопасность. Семнадцать решений, уточнивших ТЗ по ходу, записаны туда же.</p></div>
-    <div class="tl-step reveal"><div class="tl-num">03 · август–сентябрь</div><h4>Разработка с Claude Code</h4><p>Домен — чистыми функциями с тестами до интерфейса. Фазами: авторизация, курсы и уроки, ДЗ и тесты, баллы, оплаты, уведомления, WhatsApp.</p></div>
-    <div class="tl-step reveal"><div class="tl-num">04 · сентябрь</div><h4>Деплой и документация</h4><p>Docker, GitHub Actions, Coolify на VPS, бэкапы. Инструкция запуска написана для владельца школы: где юридический вопрос, а где технический.</p></div>
-    <div class="tl-step reveal"><div class="tl-num">05 · сентябрь</div><h4>Запуск</h4><p>Школа перешла на платформу, ученики учатся на ней. 134 коммита с 21 августа, правки по обратной связи продолжаются.</p></div>
+    <div class="tl-step reveal"><div class="tl-num">01 · July</div><h4>The spec</h4><p>A 130 KB product plan: how the school runs, every calculation, the access matrix. The big decision — “no cohorts” — was made right here.</p></div>
+    <div class="tl-step reveal"><div class="tl-num">02 · August</div><h4>Rules for the agents</h4><p>A project rules file: the stack, the folder structure, what must never be eyeballed, security. Seventeen decisions that refined the spec along the way went in there too.</p></div>
+    <div class="tl-step reveal"><div class="tl-num">03 · August–September</div><h4>Building with Claude Code</h4><p>The domain first, as pure functions with tests, before any UI. In phases: auth, courses and lessons, homework and quizzes, points, payments, notifications, WhatsApp.</p></div>
+    <div class="tl-step reveal"><div class="tl-num">04 · September</div><h4>Deploy and docs</h4><p>Docker, GitHub Actions, Coolify on a VPS, backups. The launch guide is written for the school’s owner: which questions are legal and which are technical.</p></div>
+    <div class="tl-step reveal"><div class="tl-num">05 · September</div><h4>Launch</h4><p>The school moved onto the platform, and students are learning on it. 134 commits since August 21, and feedback-driven tweaks keep coming.</p></div>
   </div>
   <div class="stat-grid wide reveal" style="margin-top:30px;">
-    <div class="stat-card"><div class="stat-num">150k+</div><div class="stat-label">строк TypeScript в приложении</div></div>
-    <div class="stat-card"><div class="stat-num">490+</div><div class="stat-label">файлов с тестами: домен, доступ, дизайн-правила</div></div>
-    <div class="stat-card"><div class="stat-num">134</div><div class="stat-label">коммита за четыре недели</div></div>
-    <div class="stat-card"><div class="stat-num">86</div><div class="stat-label">оформленных уроков через генератор</div></div>
+    <div class="stat-card"><div class="stat-num">150k+</div><div class="stat-label">lines of TypeScript in the app</div></div>
+    <div class="stat-card"><div class="stat-num">490+</div><div class="stat-label">test files: domain, access, design rules</div></div>
+    <div class="stat-card"><div class="stat-num">134</div><div class="stat-label">commits in four weeks</div></div>
+    <div class="stat-card"><div class="stat-num">86</div><div class="stat-label">lessons styled by the generator</div></div>
   </div>
   <div class="honest reveal">
-    <b>Честно про ИИ.</b> Код писали агенты под моим управлением: я проектировала модель данных и правила, ставила задачи, читала результат, ловила противоречия с ТЗ и возвращала на доработку. Правила проекта росли вместе с продуктом, и именно они позволили одному человеку удержать систему такого размера в целостности.
+    <b>The honest bit about AI.</b> The code was written by agents under my direction: I designed the data model and the rules, set the tasks, read the results, caught contradictions with the spec and sent work back for another pass. The project rules grew along with the product, and they’re exactly what let one person keep a system this size in one piece.
   </div>
 </section>
 
@@ -346,20 +350,20 @@
   <div class="contact-card">
     <div class="blob-soft" style="width:280px;height:280px;background:var(--rose);opacity:.28;top:-70px;left:-60px;"></div>
     <div class="blob-soft" style="width:220px;height:220px;background:var(--terracotta);opacity:.22;bottom:-50px;right:-40px;animation-delay:-7s;"></div>
-    <div class="eyebrow reveal" style="justify-content:center;">Нужна такая же?</div>
-    <h2 class="section-title reveal">Платформа под <em>вашу</em> школу или продукт</h2>
-    <p class="reveal" style="color:rgba(253,246,240,.65);max-width:520px;margin:0 auto;">Расскажите, как устроено обучение у вас, — предложу модель данных и оценку сроков.</p>
+    <div class="eyebrow reveal" style="justify-content:center;">Want one of your own?</div>
+    <h2 class="section-title reveal">A platform for <em>your</em> school or product</h2>
+    <p class="reveal" style="color:rgba(253,246,240,.65);max-width:520px;margin:0 auto;">Tell me how learning works on your side, and I’ll come back with a data model and a timeline estimate.</p>
     <div class="contact-links reveal">
-      <a href="https://t.me/elleaa717?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C%20%D0%AD%D0%BB%D1%8C%D0%BD%D0%B0%D1%80%D0%B0%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D0%B2%D0%B0%D1%88%D0%B5%D0%B3%D0%BE%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0-%D0%BF%D0%BE%D1%80%D1%82%D1%84%D0%BE%D0%BB%D0%B8%D0%BE.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%3A%20" target="_blank" rel="noopener" style="background:var(--rose);border-color:var(--rose);">✈ Написать в Telegram</a>
+      <a href="https://t.me/ellea717?text=Hi%20Elnara%21%20I%20found%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project%3A%20" target="_blank" rel="noopener" style="background:var(--rose);border-color:var(--rose);">✈ Message me on Telegram</a>
       <a href="mailto:elnara.d.r02@gmail.com">✉ elnara.d.r02@gmail.com</a>
-      <a href="index.html#works">← Другие работы</a>
+      <a href="index.html#works">← More of my work</a>
     </div>
   </div>
 </section>
 
 <footer>
-  <div class="signature" id="signature"><span class="dot"></span>Этот сайт сделан мной, вручную и с любовью — Эльнара, 2026</div>
-  <div class="footer-note">кликни на подпись ↑</div>
+  <div class="signature" id="signature"><span class="dot"></span>This site was made by me, by hand and with love — Elnara, 2026</div>
+  <div class="footer-note">click the signature ↑</div>
 </footer>
 
 <script src="main.js" defer></script>

@@ -390,3 +390,102 @@ footer{padding:50px 6vw 70px;text-align:center;position:relative;z-index:2;}
   body,button{cursor:auto;}
   #cursor-dot,#cursor-ring{display:none;}
 }
+
+/* ==========================================================
+   КОКЕТЛИВЫЕ ДЕТАЛИ (ноябрь 2026): бантики, искорки, волна,
+   рукописный акцент. Только точечно — текст и цифры остаются
+   в основных шрифтах.
+   ========================================================== */
+:root{
+  --bow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 26'%3E%3Cg fill='%23CC7A8C'%3E%3Cpath d='M20 12C14 4 4 0 2.5 6.5 1.2 12.5 11 15.5 20 12Z'/%3E%3Cpath d='M20 12C26 4 36 0 37.5 6.5 38.8 12.5 29 15.5 20 12Z'/%3E%3Cpath d='M18.2 13.2 12.5 25l4.2-1.3 3-9.8Z'/%3E%3Cpath d='M21.8 13.2 27.5 25l-4.2-1.3-3-9.8Z'/%3E%3C/g%3E%3Ccircle cx='20' cy='12' r='3.4' fill='%23A85068'/%3E%3Cpath d='M8 7.5c3 .3 6 1.6 8.5 3.6M32 7.5c-3 .3-6 1.6-8.5 3.6' stroke='%23F8DEE2' stroke-width='1.2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+.flourish{font-family:'Marck Script','Bricolage Grotesque',cursive;font-weight:400;color:var(--rose-deep);font-size:1.45em;letter-spacing:0;display:inline-block;transform:rotate(-4deg);margin-right:.15em;line-height:1;}
+.hero-eyebrow .flourish{font-size:1.9em;}
+.signature .flourish{color:var(--rose-deep);font-size:1.35em;transform:rotate(-3deg) translateY(1px);}
+
+/* бантик вместо чёрточки у надзаголовков */
+.eyebrow::before{width:30px;height:20px;background:var(--bow) center/contain no-repeat;}
+.contact-card .eyebrow::before{background:var(--bow) center/contain no-repeat;filter:brightness(1.25);}
+
+/* искорка и волна у заголовков разделов */
+.section-title em{text-decoration:underline wavy rgba(204,122,140,.55);text-decoration-thickness:2px;text-underline-offset:.18em;text-decoration-skip-ink:none;}
+.section-title::after{content:'✦';color:var(--rose);font-size:.42em;vertical-align:super;margin-left:.25em;display:inline-block;animation:twinkle 3.2s ease-in-out infinite;}
+.contact-card .section-title::after{color:var(--blush);}
+@keyframes twinkle{0%,100%{opacity:.35;transform:scale(.8) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(20deg)}}
+
+/* кнопки: сердечко появляется при наведении */
+.btn-primary::after{content:'♡';font-size:1em;line-height:1;opacity:0;width:0;overflow:hidden;transition:opacity .3s, width .3s;}
+.btn-primary:hover::after{opacity:1;width:1em;}
+.btn-ghost:hover{border-color:var(--rose);color:var(--rose-deep);}
+
+/* карточки: кружевной пунктир и бантик на главной */
+.stat-card{border:1px dashed rgba(204,122,140,.28);}
+.chip{transition:background .3s,color .3s,transform .3s;}
+.chip:hover{background:var(--blush);color:var(--rose-deep);transform:translateY(-2px) rotate(-1deg);}
+.work-featured{position:relative;}
+.work-featured::after{content:'';position:absolute;top:-14px;right:34px;width:56px;height:38px;background:var(--bow) center/contain no-repeat;z-index:4;transform:rotate(8deg);filter:drop-shadow(0 6px 10px rgba(168,80,104,.25));pointer-events:none;}
+.case-num{position:relative;}
+.service-card::before{content:'';position:absolute;top:18px;right:18px;width:26px;height:17px;background:var(--bow) center/contain no-repeat;opacity:.55;transition:opacity .3s,transform .3s;}
+.service-card:hover::before{opacity:1;transform:rotate(-8deg) scale(1.1);}
+
+/* ленточка-разделитель между разделами */
+.ribbon{display:flex;align-items:center;justify-content:center;gap:14px;max-width:560px;margin:0 auto;padding:0 6vw;position:relative;z-index:2;}
+.ribbon::before,.ribbon::after{content:'';flex:1;height:1.5px;background:linear-gradient(90deg,transparent,rgba(204,122,140,.55));}
+.ribbon::after{background:linear-gradient(90deg,rgba(204,122,140,.55),transparent);}
+.ribbon i{width:40px;height:26px;background:var(--bow) center/contain no-repeat;display:block;}
+
+/* подвал */
+.footer-vibe{max-width:520px;margin:18px auto 0;font-size:.88rem;line-height:1.6;color:var(--ink-soft);}
+
+/* ===== Мультики ===== */
+.toon-intro{max-width:720px;color:var(--ink-soft);font-size:1.02rem;line-height:1.7;margin-bottom:36px;}
+.toon-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+.toon-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;position:relative;}
+.toon-card video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#1b1426;display:block;}
+.toon-body{padding:18px 20px 22px;}
+.toon-ep{font-size:.72rem;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--rose);margin-bottom:6px;}
+.toon-body h3{font-size:1.08rem;line-height:1.25;margin-bottom:8px;}
+.toon-body p{font-size:.86rem;line-height:1.55;color:var(--ink-soft);}
+.toon-tech{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px;}
+@media (max-width:1100px){.toon-grid{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:560px){.toon-grid{grid-template-columns:1fr 1fr;gap:12px;}.toon-body{padding:12px 12px 16px;}.toon-body h3{font-size:.95rem;}.toon-body p{display:none;}}
+
+/* ===== Мини-игра ===== */
+#game .game-wrap{border-radius:36px;padding:clamp(18px,4vw,44px);background-color:#fff;
+  background-image:linear-gradient(90deg,rgba(248,222,226,.55) 50%,transparent 50%),linear-gradient(rgba(248,222,226,.55) 50%,transparent 50%);
+  background-size:34px 34px;box-shadow:var(--shadow);position:relative;}
+#game .game-wrap::before{content:'';position:absolute;top:-18px;left:50%;width:70px;height:46px;margin-left:-35px;background:var(--bow) center/contain no-repeat;filter:drop-shadow(0 6px 10px rgba(168,80,104,.25));}
+#game .game-lead{color:var(--ink-soft);max-width:620px;margin-bottom:28px;line-height:1.7;}
+
+@media (prefers-reduced-motion: reduce){
+  .section-title::after{animation:none;opacity:.8;}
+}
+
+/* мобильное меню: закрытое не выглядывает даже на низком экране */
+#mobileMenu{visibility:hidden;overflow-y:auto;justify-content:safe center;padding:80px 0 40px;transition:transform .5s cubic-bezier(.7,0,.3,1),visibility 0s linear .5s;}
+#mobileMenu.open{visibility:visible;transition:transform .5s cubic-bezier(.7,0,.3,1),visibility 0s;}
+
+/* широкая карточка работы: картинка слева, текст справа */
+@media (min-width:921px){
+  .work-card.work-wide{grid-column:1/-1;display:grid;grid-template-columns:1.25fr 1fr;align-items:stretch;}
+  .work-card.work-wide .work-media{aspect-ratio:auto;min-height:100%;}
+  .work-card.work-wide .work-body{display:flex;flex-direction:column;justify-content:center;padding:36px 40px;}
+}
+.signature .flourish{margin:0 .05em 0 .12em;}
+
+/* главная карточка платформы с видео: видео сверху во всю ширину */
+.work-featured.has-video{grid-template-columns:1fr;}
+.feat-media--video{min-height:0;aspect-ratio:16/10;background:#FDF6F0;}
+.feat-media--video::before{display:none;}
+.feat-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.feat-media--video .feat-badge{background:rgba(255,255,255,.75);border-color:rgba(204,122,140,.35);color:var(--ink);}
+.work-featured.has-video .feat-body{padding:34px 44px 38px;}
+@media (min-width:921px){
+  .work-featured.has-video .feat-body{display:grid;grid-template-columns:1.1fr 1fr;column-gap:44px;align-items:start;}
+  .work-featured.has-video .feat-body > *{grid-column:1;}
+  .work-featured.has-video .feat-body > .feat-stats{grid-column:2;grid-row:1 / span 5;align-self:center;}
+}
+#game .game-wrap::before{display:none;} /* у самой игры свой бантик */
+.feat-media--video .feat-badge{left:auto;right:18px;}
+.work-featured.has-video::after{right:auto;left:34px;transform:rotate(-8deg);} /* бантик слева, значок справа */
+.signature .flourish{margin-right:-.12em;}

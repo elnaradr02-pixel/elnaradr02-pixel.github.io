@@ -1,391 +1,410 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Эльнара Рустамкызы — портфолио</title>
-<meta name="description" content="Эльнара Рустамкызы — портфолио: учебная платформа Alfa Z (Next.js + PostgreSQL), сайты, интерактивные уроки и Telegram-боты. Пишу код руками и ускоряю разработку через AI-assisted development.">
+<title>Elnara Rustamkyzy — portfolio</title>
+<meta name="description" content="Elnara Rustamkyzy — portfolio: the Alfa Z learning platform (Next.js + PostgreSQL), websites and lessons that play like games. Hand-written code, accelerated with AI-assisted development.">
 <meta name="theme-color" content="#FDF6F0">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://elnaradr02-pixel.github.io/">
-<link rel="alternate" hreflang="ru" href="https://elnaradr02-pixel.github.io/">
-<link rel="alternate" hreflang="en" href="https://elnaradr02-pixel.github.io/en.html">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Эльнара Рустамкызы","alternateName":"Elnara Rustamkyzy","url":"https://elnaradr02-pixel.github.io/","image":"https://elnaradr02-pixel.github.io/elnara-photo.jpg","jobTitle":"Веб-разработчик: учебные платформы, сайты, интерактивные уроки","email":"mailto:elnara.d.r02@gmail.com","sameAs":["https://github.com/elnaradr02-pixel","https://t.me/elleaa717"],"knowsAbout":["Next.js","TypeScript","PostgreSQL","HTML/CSS/JS","AI-assisted development","Интерактивные уроки","Геймификация"]}
-</script>
-<!-- превью ссылки в Telegram / Instagram / WhatsApp -->
+<link rel="alternate" hreflang="ru" href="https://elnaradr02-pixel.github.io/ru.html">
+<link rel="alternate" hreflang="en" href="https://elnaradr02-pixel.github.io/">
+<link rel="alternate" hreflang="x-default" href="https://elnaradr02-pixel.github.io/">
 <meta property="og:type" content="website">
-<meta property="og:locale" content="ru_RU">
+<meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://elnaradr02-pixel.github.io/">
-<meta property="og:title" content="Эльнара Рустамкызы — портфолио">
-<meta property="og:description" content="Учебная платформа Alfa Z, сайты, интерактивные уроки и боты. Код руками + AI-assisted development.">
+<meta property="og:title" content="Elnara Rustamkyzy — portfolio">
+<meta property="og:description" content="The Alfa Z learning platform, websites and lessons that play like games. Hand-written code + AI-assisted development.">
 <meta property="og:image" content="https://elnaradr02-pixel.github.io/og.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Эльнара Рустамкызы — портфолио">
-<meta name="twitter:description" content="Учебная платформа Alfa Z, сайты, интерактивные уроки и боты.">
+<meta name="twitter:title" content="Elnara Rustamkyzy — portfolio">
+<meta name="twitter:description" content="The Alfa Z learning platform, websites and lessons that play like games.">
 <meta name="twitter:image" content="https://elnaradr02-pixel.github.io/og.jpg?v=2">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Elnara Rustamkyzy","url":"https://elnaradr02-pixel.github.io/","image":"https://elnaradr02-pixel.github.io/elnara-photo.jpg","jobTitle":"Web developer: learning platforms, websites, interactive lessons","email":"mailto:elnara.d.r02@gmail.com","sameAs":["https://github.com/elnaradr02-pixel","https://t.me/ellea717"],"knowsAbout":["Next.js","TypeScript","PostgreSQL","HTML/CSS/JS","AI-assisted development","Interactive lessons","Gamification"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700;800&family=Marck+Script&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="game.css">
 </head>
 <body>
 
 <div id="preloader">
-  <div class="loader-mark">ЭР</div>
+  <div class="loader-mark">ER</div>
   <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
 </div>
 
-<div class="noise"></div>
 <div class="bg-blobs"><div class="blob blob1"></div><div class="blob blob2"></div><div class="blob blob3"></div></div>
 <div id="cursor-dot"></div>
 <div id="cursor-ring"></div>
 <canvas id="confetti-canvas"></canvas>
 
 <header id="siteHeader">
-  <a href="#hero" class="logo-mark">ЭР<span class="heart-css" style="--hs:9px"></span></a>
+  <a href="#hero" class="logo-mark">ER<span class="heart-css" style="--hs:9px"></span></a>
   <nav class="desktop-nav">
-    <a href="#about">Обо мне</a>
-    <a href="#works">Работы</a>
-    <a href="#cases">Кейсы</a>
-    <a href="#services">Услуги</a>
-    <a href="#contact">Контакты</a>
-    <a href="en.html" class="nav-lang" lang="en" hreflang="en">EN</a>
+    <a href="#about">About</a>
+    <a href="#works">Work</a>
+    <a href="#cartoons">Cartoons</a>
+    <a href="#cases">Cases</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+    <a href="ru.html" class="nav-lang" lang="ru" hreflang="ru">RU</a>
   </nav>
-  <button class="burger" id="burger" aria-label="Меню">
+  <button class="burger" id="burger" aria-label="Menu">
     <span class="heart-css burger-heart"></span>
     <span class="burger-x x1"></span>
     <span class="burger-x x2"></span>
   </button>
 </header>
 
-<div id="mobileMenu" role="dialog" aria-label="Меню сайта">
-  <button class="menu-close" id="menuClose" aria-label="Закрыть меню"><span></span><span></span></button>
-  <a href="#about"><span class="heart-css" style="--hs:8px"></span>Обо мне</a>
-  <a href="#works"><span class="heart-css" style="--hs:8px"></span>Работы</a>
-  <a href="#cases"><span class="heart-css" style="--hs:8px"></span>Кейсы</a>
-  <a href="#services"><span class="heart-css" style="--hs:8px"></span>Услуги</a>
-  <a href="#contact"><span class="heart-css" style="--hs:8px"></span>Контакты</a>
-  <a href="en.html" class="nav-lang" lang="en" hreflang="en">EN · English version</a>
-  <div class="menu-close-hint">нажми ✕ или Esc, чтобы закрыть</div>
+<div id="mobileMenu" role="dialog" aria-label="Site menu">
+  <button class="menu-close" id="menuClose" aria-label="Close menu"><span></span><span></span></button>
+  <a href="#about"><span class="heart-css" style="--hs:8px"></span>About</a>
+  <a href="#works"><span class="heart-css" style="--hs:8px"></span>Work</a>
+  <a href="#cartoons"><span class="heart-css" style="--hs:8px"></span>Cartoons</a>
+  <a href="#cases"><span class="heart-css" style="--hs:8px"></span>Cases</a>
+  <a href="#services"><span class="heart-css" style="--hs:8px"></span>Services</a>
+  <a href="#contact"><span class="heart-css" style="--hs:8px"></span>Contact</a>
+  <a href="ru.html" class="nav-lang" lang="ru" hreflang="ru">RU · Русская версия</a>
+  <div class="menu-close-hint">press ✕ or Esc to close</div>
 </div>
 
 <!-- ================= HERO ================= -->
 <section id="hero">
   <div class="hero-inner">
     <div class="hero-text">
-      <div class="hero-eyebrow reveal">Привет, на связи</div>
-      <h1 class="hero-name reveal">Эльнара<br><span class="accent">Рустамкызы</span></h1>
-      <p class="hero-tagline reveal" id="typewriter">&nbsp;</p>
+      <div class="hero-eyebrow reveal"><span class="flourish">hey you,</span> it’s</div>
+      <h1 class="hero-name reveal">Elnara<br><span class="accent">Rustamkyzy</span></h1>
+      <p class="hero-tagline reveal" id="typewriter" data-phrases='["I build products people fall for — not just scroll past.", "Learning platforms, from the database to the very last pixel.", "Lessons so playful, teens forget they’re studying.", "Vibe-coded with AI. Reviewed by a very picky human."]'>&nbsp;</p>
       <div class="hero-cta reveal">
-        <a href="#works" class="btn btn-primary">Смотреть работы</a>
-        <a href="#contact" class="btn btn-ghost">Связаться</a>
+        <a href="#works" class="btn btn-primary">Peek at my work</a>
+        <a href="#contact" class="btn btn-ghost">Say hi</a>
       </div>
     </div>
     <div class="hero-photo-wrap reveal">
       <div class="hero-photo-glow"></div>
       <div class="hero-photo-ring"></div>
-      <img class="hero-photo" src="elnara-photo.jpg?v=2" alt="Эльнара Рустамкызы">
+      <img class="hero-photo" src="elnara-photo.jpg?v=2" alt="Elnara Rustamkyzy">
       <div class="hero-photo-tint"></div>
       <span class="hero-photo-heart"><span class="heart-css" style="--hs:16px;--hc:var(--rose-deep);"></span></span>
     </div>
   </div>
-  <div class="scroll-cue"><div class="line"></div>скролль</div>
+  <div class="scroll-cue"><div class="line"></div>scroll</div>
 </section>
 
-<!-- ================= ABOUT / ДАННЫЕ ================= -->
+<!-- ================= ABOUT ================= -->
 <section id="about">
   <div class="blob-soft" style="width:260px;height:260px;background:var(--blush);top:-40px;right:-60px;"></div>
   <div class="blob-soft" style="width:200px;height:200px;background:var(--sand);bottom:20px;left:-70px;animation-delay:-6s;"></div>
-  <div class="eyebrow reveal">Данные</div>
-  <h2 class="section-title reveal">Немного обо <em>мне</em></h2>
+  <div class="eyebrow reveal">About</div>
+  <h2 class="section-title reveal">Hello, it’s <em>me</em></h2>
   <div class="about-grid">
     <div class="about-text reveal">
-      <!-- ПРАВЬ ЗДЕСЬ: текст о себе -->
-      <p>Я разрабатываю сайты и цифровые продукты, которые не выглядят как шаблон. Ценю, когда в интерфейсе есть характер: анимация не ради анимации, а деталь, которая работает на впечатление.</p>
-      <p>Последний большой проект — учебная платформа <a href="#work-platform" class="about-link">Alfa Z</a>: full-stack продукт на Next.js и PostgreSQL с кабинетами ученика, преподавателя, куратора и админа, индивидуальными графиками, баллами, оплатами и уведомлениями родителям.</p>
-      <p>Отдельно — придумываю уроки-игры. Сейчас это курс <a href="#case-3" class="about-link">«Геймдев: Уровень 51»</a>: каждый урок — хакерский терминал, интерактивное кино или платформер, а код ученика исполняется прямо в уроке.</p>
-      <p>Пишу код руками и применяю AI-assisted development там, где это ускоряет процесс, — без потери в качестве и продуманности деталей.</p>
+      <p>I make websites and digital products with personality: soft on the outside, rock-solid on the inside. If an animation doesn’t make you smile or understand something faster, it doesn’t make the cut.</p>
+      <p>My biggest love right now is the <a href="#work-platform" class="about-link">Alfa Z</a> learning platform: Next.js and PostgreSQL under the hood, dashboards for students, teachers, curators and admins, personal schedules, points, payments and parent notifications.</p>
+      <p>My favourite toy: lessons that play like games. The <a href="#case-3" class="about-link">“Gamedev: Level 51”</a> course turns every lesson into a hacker terminal, an interactive film or a platformer, and the student’s own code runs right inside it. On weekends I make <a href="#cartoons" class="about-link">cartoons drawn in code</a>.</p>
+      <p>I vibe-code with AI agents and review every line like it’s a first date: politely, but with very high standards.</p>
     </div>
     <div class="reveal">
       <div class="stat-grid">
-        <div class="stat-card"><div class="stat-num">1</div><div class="stat-label">учебная платформа в работе у школы — full-stack, с нуля</div></div>
-        <div class="stat-card"><div class="stat-num">3+</div><div class="stat-label">сданных сайта и лендинга</div></div>
-        <div class="stat-card"><div class="stat-num">770+</div><div class="stat-label">коммитов в платформе Alfa Z</div></div>
-        <div class="stat-card"><div class="stat-num">2</div><div class="stat-label">языка в продуктах · русский и казахский</div></div>
+        <div class="stat-card"><div class="stat-num">1</div><div class="stat-label">learning platform in production, full-stack, from scratch</div></div>
+        <div class="stat-card"><div class="stat-num">3+</div><div class="stat-label">websites and landing pages shipped</div></div>
+        <div class="stat-card"><div class="stat-num">770+</div><div class="stat-label">commits in the Alfa Z platform</div></div>
+        <div class="stat-card"><div class="stat-num">2</div><div class="stat-label">product languages · Russian and Kazakh</div></div>
       </div>
       <div class="skill-chips">
         <span class="chip">Next.js / TypeScript</span>
         <span class="chip">PostgreSQL / Prisma</span>
         <span class="chip">HTML / CSS / JS</span>
         <span class="chip">Docker / CI-CD</span>
-        <span class="chip">Telegram-боты</span>
+        <span class="chip">Animation in code</span>
         <span class="chip">AI-assisted development</span>
-        <span class="chip">Интерактивные уроки</span>
-        <span class="chip">UI-анимация</span>
-        <span class="chip">Геймификация</span>
+        <span class="chip">Interactive lessons</span>
+        <span class="chip">UI animation</span>
+        <span class="chip">Gamification</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ================= ДЕМОНСТРАЦИЯ РАБОТ ================= -->
+<!-- ================= WORK ================= -->
 <section id="works">
   <div class="blob-soft" style="width:240px;height:240px;background:var(--sand);top:5%;right:-70px;animation-delay:-4s;"></div>
   <div class="blob-soft" style="width:200px;height:200px;background:var(--blush);bottom:5%;left:-60px;animation-delay:-11s;"></div>
-  <div class="eyebrow reveal">Демонстрация работ</div>
-  <h2 class="section-title reveal">Что я <em>делаю</em> руками</h2>
+  <div class="eyebrow reveal">Selected work</div>
+  <h2 class="section-title reveal">Made with <em>love</em> (and tests)</h2>
 
   <div class="work-grid">
 
-    <!-- ГЛАВНЫЙ ПРОЕКТ: учебная платформа Alfa Z -->
-    <article class="work-card work-featured reveal" id="work-platform">
-      <div class="feat-media">
-        <div class="feat-badge"><span class="heart-css"></span>главный проект · 2026</div>
-        <div class="feat-win feat-win-main">
-          <div class="feat-win-bar"><i></i><i></i><i></i></div>
-          <img src="img/platform-courses.jpg" srcset="img/platform-courses-sm.jpg 900w, img/platform-courses.jpg 1800w" sizes="(max-width:920px) 76vw, 560px" alt="Alfa Z — конструктор курсов в кабинете администратора" loading="lazy" width="1800" height="1012">
-        </div>
-        <div class="feat-win feat-win-lesson">
-          <div class="feat-win-bar"><i></i><i></i><i></i></div>
-          <img src="img/platform-lesson.jpg" srcset="img/platform-lesson-sm.jpg 900w, img/platform-lesson.jpg 1800w" sizes="(max-width:920px) 56vw, 420px" alt="Alfa Z — интерактивный урок внутри платформы" loading="lazy" width="1800" height="1125">
-        </div>
+    <article class="work-card work-featured has-video reveal" id="work-platform">
+      <div class="feat-media feat-media--video">
+        <div class="feat-badge"><span class="heart-css"></span>flagship project · 2026</div>
+        <video class="feat-video" src="video/platform-en.mp4" poster="img/platform-en.jpg" autoplay muted loop playsinline preload="metadata" width="1600" height="1000" aria-label="Alfa Z Platform in the new interface: sign-in, student, course map, curator, admin, light and dark glass"></video>
       </div>
       <div class="feat-body">
-        <div class="feat-kicker">Учебная платформа · уже в работе у школы</div>
-        <h3>Alfa Z Platform — учебная платформа с контролем обучения</h3>
-        <p>Full-stack продукт, спроектированный и собранный с нуля: кабинеты ученика, преподавателя, куратора и админа, индивидуальный график от даты старта каждого ученика, ДЗ и тесты, баллы и лидерборд, учёт оплат, сертификаты, уведомления родителям в WhatsApp. Интерфейс RU / KZ, тёмная тема, PWA.</p>
+        <div class="feat-kicker">Learning platform · live and in use</div>
+        <h3>Alfa Z Platform — a learning platform with progress control</h3>
+        <p>A full-stack product designed and built from scratch: dashboards for students, teachers, curators and admins, a personal schedule from each student's start date, homework and quizzes, points and a leaderboard, payment tracking, certificates, WhatsApp notifications for parents. RU / KZ interface, dark theme, PWA.</p>
         <div class="feat-stats">
-          <div class="feat-stat"><b>4</b><span>роли и матрица доступа</span></div>
-          <div class="feat-stat"><b>95</b><span>таблиц в базе данных</span></div>
-          <div class="feat-stat"><b>150k+</b><span>строк TypeScript</span></div>
-          <div class="feat-stat"><b>490+</b><span>файлов с тестами</span></div>
+          <div class="feat-stat"><b>4</b><span>roles and an access matrix</span></div>
+          <div class="feat-stat"><b>95</b><span>database tables</span></div>
+          <div class="feat-stat"><b>150k+</b><span>lines of TypeScript</span></div>
+          <div class="feat-stat"><b>490+</b><span>test files</span></div>
         </div>
         <div class="tag-row"><span>Next.js 15</span><span>TypeScript</span><span>PostgreSQL / Prisma</span><span>Auth.js</span><span>Docker + CI/CD</span><span>AI-assisted dev</span></div>
         <div class="work-links">
-          <a class="work-link" href="https://platformalfa-z.kz/" target="_blank" rel="noopener">Открыть платформу ↗</a>
-          <a class="work-link work-link--case" href="alfa-z-platform.html">Подробный разбор →</a>
-          <a class="work-link work-link--case" href="#case-platform">Кейс ↓</a>
+          <a class="work-link" href="https://platformalfa-z.kz/" target="_blank" rel="noopener">Open the platform ↗</a>
+          <a class="work-link work-link--case" href="alfa-z-platform.html">Full case study →</a>
+          <a class="work-link work-link--case" href="#case-platform">Case ↓</a>
         </div>
       </div>
     </article>
 
     <div class="work-card reveal" data-tilt>
       <div class="work-media wm-shot">
-        <img class="work-shot" src="img/alfa-z-site.jpg" srcset="img/alfa-z-site-sm.jpg 900w, img/alfa-z-site.jpg 1800w" sizes="(max-width:920px) 92vw, 600px" alt="alfa-z.kz — сайт школы программирования" loading="lazy" width="1800" height="1125">
-        <div class="tag-soon">сайт в сети</div>
+        <img class="work-shot" src="img/alfa-z-site.jpg" srcset="img/alfa-z-site-sm.jpg 900w, img/alfa-z-site.jpg 1800w" sizes="(max-width:920px) 92vw, 600px" alt="alfa-z.kz — programming school website" loading="lazy" width="1800" height="1125">
+        <div class="tag-soon">live</div>
       </div>
       <div class="work-body">
-        <h3>Alfa Z — сайт школы программирования</h3>
-        <p>Лендинг с нестандартной палитрой вместо шаблонов конкурентов, три языка (KZ / RU / EN), полностью адаптирован под мобильные.</p>
-        <div class="tag-row"><span>Лендинг</span><span>AI-assisted dev</span><span>Продакшен</span></div>
+        <h3>Alfa Z — programming school website</h3>
+        <p>A landing page with a palette no competitor uses and a tiny code playground right on the first screen. Three languages (KZ / RU / EN), fully responsive.</p>
+        <div class="tag-row"><span>Landing page</span><span>AI-assisted dev</span><span>Production</span></div>
         <div class="work-links">
-          <a class="work-link" href="https://alfa-z.kz/" target="_blank" rel="noopener">Открыть сайт ↗</a>
-          <a class="work-link work-link--case" href="#case-1">Кейс ↓</a>
+          <a class="work-link" href="https://alfa-z.kz/" target="_blank" rel="noopener">Open the site ↗</a>
+          <a class="work-link work-link--case" href="#case-1">Case ↓</a>
         </div>
       </div>
     </div>
 
     <div class="work-card reveal" data-tilt>
       <div class="work-media wm-shot">
-        <img class="work-shot" src="img/demo-alfa-z-editor.jpg" srcset="img/demo-alfa-z-editor-sm.jpg 900w, img/demo-alfa-z-editor.jpg 1800w" sizes="(max-width:920px) 92vw, 600px" alt="Alfa Z — пробный урок: первый экран веб-приложения" loading="lazy" width="1800" height="1125">
-        <div class="tag-soon">в сети</div>
+        <img class="work-shot" src="img/demo-alfa-z-editor.jpg" srcset="img/demo-alfa-z-editor-sm.jpg 900w, img/demo-alfa-z-editor.jpg 1800w" sizes="(max-width:920px) 92vw, 600px" alt="Alfa Z — trial lesson web app, first screen" loading="lazy" width="1800" height="1125">
+        <div class="tag-soon">live</div>
       </div>
       <div class="work-body">
-        <h3>Alfa Z — пробный урок как веб-приложение</h3>
-        <p>Четыре шага за 60 минут: знакомство, тест на направление, создание своего первого IT-проекта в редакторе и результат, которым можно поделиться. RU / KZ, светлая и тёмная тема, вход для ментора.</p>
-        <div class="tag-row"><span>Веб-приложение</span><span>Геймификация</span><span>RU / KZ</span></div>
+        <h3>Alfa Z — the trial lesson as a web app</h3>
+        <p>Four steps in 60 minutes: meet, take a track quiz, build your first IT project in the editor and get a result to share. RU / KZ, light and dark themes, a mentor sign-in.</p>
+        <div class="tag-row"><span>Web app</span><span>Gamification</span><span>RU / KZ</span></div>
         <div class="work-links">
-          <a class="work-link" href="https://alfa-z-trial-lesson.vercel.app/" target="_blank" rel="noopener">Открыть пробный урок ↗</a>
-          <a class="work-link work-link--case" href="#case-2">Кейс ↓</a>
+          <a class="work-link" href="https://alfa-z-trial-lesson.vercel.app/" target="_blank" rel="noopener">Open the trial lesson ↗</a>
+          <a class="work-link work-link--case" href="#case-2">Case ↓</a>
         </div>
       </div>
     </div>
 
-    <div class="work-card reveal" data-tilt>
+    <div class="work-card work-wide reveal" data-tilt>
       <div class="work-media wm-shot">
-        <video class="work-shot" src="video/gamedev-level51.mp4" poster="img/gamedev-level51.jpg" autoplay muted loop playsinline preload="metadata" width="1600" height="1000" aria-label="Курс «Геймдев: Уровень 51»: кадры уроков в трёх стилях — терминал, кино и игра"></video>
-        <div class="tag-soon">новый формат · в работе</div>
+        <video class="work-shot" src="video/gamedev-level51-en.mp4" poster="img/gamedev-level51-en.jpg" autoplay muted loop playsinline preload="metadata" width="1600" height="1000" aria-label="“Gamedev: Level 51” course: lesson frames in three styles — terminal, film and game"></video>
+        <div class="tag-soon">new format · in progress</div>
       </div>
       <div class="work-body">
-        <h3>Курс «Геймдев: Уровень 51» — уроки как игра</h3>
-        <p>Курс для подростков устроен как игра из 50 уровней: у каждого свой закон, а 51-й пуст — туда встанет игра ученика. Уроки чередуют три стиля: хакерский терминал, интерактивное кино и платформер, где код ребёнка меняет физику. Героиня говорит голосом ElevenLabs, RU / KZ.</p>
-        <div class="tag-row"><span>Интерактивный урок</span><span>Геймификация</span><span>RU / KZ</span></div>
+        <h3>“Gamedev: Level 51” course — lessons as a game</h3>
+        <p>A course for teens built as a 50-level game: every level has its own law, and level 51 is empty — that is where the student’s own game goes. Lessons alternate three styles: a hacker terminal, an interactive film and a platformer where the student’s code changes the physics. The heroine speaks with an ElevenLabs voice; RU / KZ.</p>
+        <div class="tag-row"><span>Interactive lesson</span><span>Gamification</span><span>RU / KZ</span></div>
         <div class="work-links">
-          <a class="work-link work-link--case" href="#case-3">Кейс ↓</a>
+          <a class="work-link work-link--case" href="#case-3">Case ↓</a>
         </div>
       </div>
     </div>
-
-    <div class="work-card reveal" data-tilt>
-      <div class="work-media wm-shot">
-        <img class="work-shot" src="img/demo-forum-bot.jpg" srcset="img/demo-forum-bot-sm.jpg 900w, img/demo-forum-bot.jpg 1800w" sizes="(max-width:920px) 92vw, 600px" alt="Telegram-бот учёта расходов форума — демо" loading="lazy" width="1800" height="1125">
-        <div class="tag-soon">живое демо</div>
-      </div>
-      <div class="work-body">
-        <h3>Бот учёта расходов форума</h3>
-        <p>Один месседж — трата записана: сам парсит сумму и категорию, ведёт бюджет и синхронит всё в Google Таблицу. Собран за 6 часов, работает 24/7 на своём сервере.</p>
-        <div class="tag-row"><span>Telegram Bot</span><span>Google Sheets</span><span>AI-assisted dev</span></div>
-        <div class="work-links">
-          <a class="work-link" href="demos/forum-budget-bot.html" target="_blank" rel="noopener">Открыть демо ↗</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- НОВАЯ РАБОТА: скопируй любую карточку выше, положи скриншот в img/ и поменяй текст и ссылки -->
 
   </div>
 </section>
 
-<!-- ================= КЕЙСЫ ================= -->
+<div class="ribbon" aria-hidden="true"><i></i></div>
+
+<!-- ================= CARTOONS / МУЛЬТИКИ ================= -->
+<section id="cartoons">
+  <div class="blob-soft" style="width:240px;height:240px;background:var(--blush);top:4%;left:-70px;animation-delay:-3s;"></div>
+  <div class="eyebrow reveal">Cartoons</div>
+  <h2 class="section-title reveal">Cartoons drawn <em>entirely in code</em></h2>
+  <p class="toon-intro reveal">No animators, no stock footage: every frame is SVG or canvas, the music is synthesised, and the dombra in “Aldar” is a physical model of a plucked string. Voices by ElevenLabs. In Kazakh, with subtitles, vertical for Reels and TikTok.</p>
+  <div class="toon-grid">
+    <article class="toon-card reveal">
+      <video controls preload="none" playsinline poster="img/cartoons/aldar-ep01.jpg" src="video/cartoons/aldar-ep01.mp4" aria-label="Cartoon: Aldar Köse in Astana: “The Coat”"></video>
+      <div class="toon-body"><div class="toon-ep">Series · episode 1 of 8</div><h3>Aldar Köse in Astana: “The Coat”</h3><p>The trickster from Kazakh folk tales wakes up in modern Astana and out-smarts a greedy blogger live on stream.</p></div>
+    </article>
+    <article class="toon-card reveal">
+      <video controls preload="none" playsinline poster="img/cartoons/aldar-ep02.jpg" src="video/cartoons/aldar-ep02.mp4" aria-label="Cartoon: Aldar Köse in Astana: “The Money Tree”"></video>
+      <div class="toon-body"><div class="toon-ep">Series · episode 2 of 8</div><h3>Aldar Köse in Astana: “The Money Tree”</h3><p>A crypto guru bans everyone who asks for a refund. A 14-year-old Alfa Z student reads his coin’s code out loud, and Aldar sells him a money tree.</p></div>
+    </article>
+    <article class="toon-card reveal">
+      <video controls preload="none" playsinline poster="img/cartoons/pixel-ep01.jpg" src="video/cartoons/pixel-ep01.mp4" aria-label="Cartoon: Pixel"></video>
+      <div class="toon-body"><div class="toon-ep">Series · episode 1 of 8</div><h3>Pixel</h3><p>Alikhan, 13, finishes his first platformer at 23:47, hits Run, and the game loads him. Now he has to finish it from the inside before the midnight autosave.</p></div>
+    </article>
+    <article class="toon-card reveal">
+      <video controls preload="none" playsinline poster="img/cartoons/vibecoder.jpg" src="video/cartoons/vibecoder.mp4" aria-label="Cartoon: Alfa Z: the vibe coder"></video>
+      <div class="toon-body"><div class="toon-ep">Short film</div><h3>Alfa Z: the vibe coder</h3><p>A hand-inked film about a bored teen who builds his first bot and ends up with the whole class playing his game. Every stroke is canvas JavaScript, every sound is Web Audio.</p></div>
+    </article>
+  </div>
+  <div class="toon-tech skill-chips reveal"><span class="chip">Every frame drawn in code</span><span class="chip">Synthesised music</span><span class="chip">Voices: ElevenLabs</span><span class="chip">Kazakh with subtitles</span><span class="chip">9:16 for Reels</span></div>
+</section>
+
+<div class="ribbon" aria-hidden="true"><i></i></div>
+
+<!-- ================= CASES ================= -->
 <section id="cases">
   <div class="blob-soft" style="width:240px;height:240px;background:var(--blush);top:-20px;right:6%;animation-delay:-5s;"></div>
   <div class="blob-soft" style="width:200px;height:200px;background:var(--sand);bottom:10%;left:-60px;animation-delay:-10s;"></div>
-  <div class="eyebrow reveal">Кейсы</div>
-  <h2 class="section-title reveal">Как я <em>решаю</em> задачи</h2>
+  <div class="eyebrow reveal">Case studies</div>
+  <h2 class="section-title reveal">How I <em>solve</em> problems</h2>
 
   <div class="case-list">
 
     <article class="case-card reveal" id="case-platform">
-      <div class="case-head"><span class="case-num">01</span><h3>Учебная платформа Alfa Z — от схемы базы данных до кабинета ученика</h3></div>
-      <div class="case-block"><span class="case-label problem">Проблема</span>
-        <p>Школе нужна была не витрина с видеоуроками, а система контроля обучения. Потоков нет: каждый ученик стартует в свой день и идёт по личному графику, а значит, никто не заметит, что ребёнок «встал», если система сама не считает отставание. Готовые LMS этого не умеют, а ещё не знают про куратора, оплату по абонементу и родителя, которому нужно написать в WhatsApp.</p></div>
-      <div class="case-block"><span class="case-label solution">Решение</span>
-        <p>Спроектировала и реализовала платформу с нуля как full-stack продукт: Next.js 15 + TypeScript, PostgreSQL + Prisma, Auth.js, фоновые задачи на pg-boss, письма через Resend, Web Push и WhatsApp-уведомления, Sentry, деплой в Docker через GitHub Actions на VPS. Внутри — четыре роли с матрицей доступа, график открытия уроков от даты старта с паузами и заморозками, автоматический расчёт отставания и лестница эскалации для куратора, баллы, стрики и месячный лидерборд, тесты с банком вопросов и безопасным пересчётом, учёт оплат с блокировкой доступа, сертификаты, редактор уроков на CodeMirror с sandbox-рендером и 43 мини-игры внутри уроков. Курсы существуют параллельно на русском и казахском.</p></div>
-      <div class="case-block"><span class="case-label result">Результат</span>
-        <p>Платформа запущена на platformalfa-z.kz и уже используется школой: ученики проходят на ней уроки, сдают ДЗ и копят баллы, основатель принял результат. Вход по приглашению, интерфейс RU / KZ, тёмная тема, PWA с push-уведомлениями. Куратор видит риск-флаги по отставанию, родитель получает отчёт и предупреждения об оплате в WhatsApp, админ — аудит всех действий. Весь путь от ТЗ до релиза пройден одним человеком с ИИ-агентами: первая версия — за месяц, сейчас 770+ коммитов и 490+ файлов с тестами.</p></div>
+      <div class="case-head"><span class="case-num">01</span><h3>Alfa Z learning platform — from the database schema to the student dashboard</h3></div>
+      <div class="case-block"><span class="case-label problem">Problem</span>
+        <p>The school needed a system that controls learning, not a shelf of video lessons. There are no cohorts: every student starts on their own day and follows a personal schedule, so nobody notices a child has stalled unless the system computes the lag itself. Off-the-shelf LMSs cannot do that, and they know nothing about curators, lesson-based subscriptions or a parent who needs a WhatsApp message.</p></div>
+      <div class="case-block"><span class="case-label solution">Solution</span>
+        <p>Designed and built the platform from scratch as a full-stack product: Next.js 15 + TypeScript, PostgreSQL + Prisma, Auth.js, background jobs on pg-boss, email via Resend, Web Push and WhatsApp notifications, Sentry, Docker deploys via GitHub Actions to a VPS. Inside: four roles with an access matrix, a lesson unlock schedule from the start date with pauses and freezes, automatic lag calculation and an escalation ladder for curators, points, streaks and a monthly leaderboard, quizzes with a question bank and safe regrading, payment tracking with access blocking, certificates, a CodeMirror lesson editor with sandboxed rendering and 43 mini-games inside lessons. Courses exist in parallel in Russian and Kazakh.</p></div>
+      <div class="case-block"><span class="case-label result">Result</span>
+        <p>The platform is live at platformalfa-z.kz and already in use by the school: students take lessons, submit homework and earn points, and the founder has signed off on the result. Invite-only access, RU / KZ interface, dark theme, PWA with push notifications. Curators see lag-based risk flags, parents get reports and payment reminders in WhatsApp, admins get a full audit log. The whole path from spec to release was walked by one person with AI agents: the first version took a month; now 770+ commits and 490+ test files.</p></div>
       <div class="tag-row"><span>Next.js / TypeScript</span><span>PostgreSQL / Prisma</span><span>Docker + GitHub Actions</span><span>AI-assisted dev</span></div>
-      <div class="work-links" style="margin-top:18px;"><a class="work-link" href="alfa-z-platform.html">Читать подробный разбор: архитектура, роли, что было сложно →</a></div>
+      <div class="work-links" style="margin-top:18px;"><a class="work-link" href="alfa-z-platform.html">The full story: architecture, roles and the hard parts →</a></div>
     </article>
 
     <article class="case-card reveal" id="case-1">
-      <div class="case-head"><span class="case-num">02</span><h3>Сайт школы Alfa-Z — нестандартный дизайн вместо шаблона конкурентов</h3></div>
-      <div class="case-block"><span class="case-label problem">Проблема</span>
-        <p>Изучила сайты конкурирующих IT-школ и заметила, что почти все используют одну и ту же визуальную формулу: зелёный, фиолетовый, неоновый, синий, чёрный. Сайты выглядят взаимозаменяемо, перегружены «водой» и часто плохо работают на мобильных устройствах.</p></div>
-      <div class="case-block"><span class="case-label solution">Решение</span>
-        <p>Спроектировала и самостоятельно реализовала сайт с нестандартной палитрой (полночный, коралловый, кремовый тона), которой не встречала у конкурентов. Убрала лишний текст — только конкретная информация о том, чем занимаются дети на курсах, с примерами работ на первом экране. Сайт адаптирован и протестирован в мобильной и веб-версии без лагов.</p></div>
-      <div class="case-block"><span class="case-label result">Результат</span>
-        <p>Сайт запущен (16 июля 2026), опубликован на GitHub, работает стабильно на всех устройствах. Родитель, зайдя на сайт, за секунды понимает, чем будет заниматься ребёнок — без необходимости звонить менеджеру.</p></div>
-      <div class="tag-row"><span>AI-assisted dev</span><span>GitHub</span><span>ИИ-агенты для вёрстки и контента</span></div>
+      <div class="case-head"><span class="case-num">02</span><h3>Alfa-Z school website — a distinctive design instead of the competitors' template</h3></div>
+      <div class="case-block"><span class="case-label problem">Problem</span>
+        <p>I studied competing IT schools' websites and noticed they all share one visual formula: green, purple, neon, blue, black. The sites look interchangeable, are padded with filler text and often work poorly on mobile.</p></div>
+      <div class="case-block"><span class="case-label solution">Solution</span>
+        <p>Designed and built a site with an unusual palette (midnight, coral, cream) I had not seen at any competitor. Cut the filler: only concrete information about what kids do on the courses, with work samples on the first screen. Tested on mobile and desktop with no jank.</p></div>
+      <div class="case-block"><span class="case-label result">Result</span>
+        <p>Launched July 16, 2026, published on GitHub, stable on every device. A parent understands within seconds what their child will be doing, without calling a manager.</p></div>
+      <div class="tag-row"><span>AI-assisted dev</span><span>GitHub</span><span>AI agents for layout and content</span></div>
     </article>
 
     <article class="case-card reveal" id="case-2">
-      <div class="case-head"><span class="case-num">03</span><h3>Конструктор пробного урока — персонализация вместо скучного Zoom-занятия</h3></div>
-      <div class="case-block"><span class="case-label problem">Проблема</span>
-        <p>Стандартный формат пробного урока — час в Zoom, где ребёнок просто повторяет действия за преподавателем. Формат скучный и плохо продаёт курс: родитель не видит наглядного результата, ребёнок не вовлечён.</p></div>
-      <div class="case-block"><span class="case-label solution">Решение</span>
-        <p>Разработала HTML-страницу со встроенным редактором сайта. Ребёнок сам вводит имя, возраст, интересы, будущую профессию, загружает фото семьи/питомца/любимого места, выбирает структуру и оформление — и на выходе получает свой собственный мини-сайт-портфолио. На сайте также размещены интерактивные примеры каждого из 5 направлений школы (например, мини-игра на Unity, демо шифра Цезаря для курса по алгоритмам), чтобы ребёнок на практике понял, чем будет заниматься. В конце — тест из 5 вопросов, который помогает определить подходящее направление.</p></div>
-      <div class="case-block"><span class="case-label result">Результат</span>
-        <p>Готовый сайт становится поводом похвастаться перед семьёй — это снимает основную часть работы отдела продаж ещё до звонка менеджера. Пробный урок вырос в отдельное веб-приложение (alfa-z-trial-lesson.vercel.app): четыре шага, RU / KZ, тёмная тема, вход для ментора.</p></div>
-      <div class="tag-row"><span>AI-assisted dev</span><span>Продуктовое проектирование</span><span>Пользовательский путь</span></div>
+      <div class="case-head"><span class="case-num">03</span><h3>Trial-lesson builder — personalisation instead of a boring Zoom class</h3></div>
+      <div class="case-block"><span class="case-label problem">Problem</span>
+        <p>The standard trial lesson is an hour on Zoom where the child just repeats after the teacher. It is dull and sells the course poorly: the parent sees no tangible result, the child is not engaged.</p></div>
+      <div class="case-block"><span class="case-label solution">Solution</span>
+        <p>Built an HTML page with an embedded site builder. The child enters their name, age, interests and dream profession, uploads a photo of family, a pet or a favourite place, picks a structure and a theme, and walks away with their own mini portfolio site. The page also holds interactive samples of each of the school's five tracks (a Unity mini-game, a Caesar cipher demo for the algorithms course) so the child feels what the course is about, plus a five-question quiz that suggests the right track.</p></div>
+      <div class="case-block"><span class="case-label result">Result</span>
+        <p>The finished site becomes something to show off to the family, which does most of the sales team's job before a manager ever calls. The trial lesson has grown into a standalone web app (alfa-z-trial-lesson.vercel.app): four steps, RU / KZ, dark theme, a mentor sign-in.</p></div>
+      <div class="tag-row"><span>AI-assisted dev</span><span>Product design</span><span>User journey</span></div>
     </article>
 
     <article class="case-card reveal" id="case-3">
-      <div class="case-head"><span class="case-num">04</span><h3>Курс «Геймдев» — живой мир вместо одного шаблона</h3></div>
-      <div class="case-block"><span class="case-label problem">Проблема</span>
-        <p>Я сама прошла первые десять уроков курса и увидела везде одну схему: миссия от «заказчика», ползунки, «угадай», «собери», «проверь ИИ». Подросткам неинтересны кафе и «дело семьи», а одна и та же логика из урока в урок быстро надоедает.</p></div>
-      <div class="case-block"><span class="case-label solution">Решение</span>
-        <p>Придумала мир «Уровень 51»: курс — игра из 50 уровней, которые «собирали разные разработчики», и у каждого свой закон — где-то нет гравитации, где-то нельзя умереть. Пятьдесят первый уровень пуст: туда встанет игра ученика, а в финале курса мир покажет титры с её названием. Ведёт героиня Нова с голосом ElevenLabs, а ИИ-напарник Автопилот говорит только текстом и иногда уверенно ошибается — так ученик учится проверять ИИ. Уроки чередуют три стиля по смыслу темы: терминал — для отладки и чтения кода, интерактивное кино из 5–7 сцен — для новых идей, платформер — для механики. Код на экране и есть исполняемый: мини-интерпретатор запускает код ребёнка прямо в уроке.</p></div>
-      <div class="case-block"><span class="case-label result">Результат</span>
-        <p>Уроки 7 и 8 уже собраны в новом мире на русском и казахском, урок 7 — во всех трёх стилях; на весь курс расписаны 48 уроков: 22 игры, 13 терминалов и 13 кино. Разнообразие держит тест, а не обещание: соседние уроки не повторяют ни формат, ни действие рук, а бот проходит каждый урок до финиша на экране телефона, как ребёнок.</p></div>
-      <div class="tag-row"><span>Мир и сценарий курса</span><span>Геймификация</span><span>AI-assisted dev</span></div>
+      <div class="case-head"><span class="case-num">04</span><h3>“Gamedev” course — a living world instead of one template</h3></div>
+      <div class="case-block"><span class="case-label problem">Problem</span>
+        <p>I went through the first ten lessons of the course myself and saw the same pattern everywhere: a mission from a “client”, sliders, “guess”, “build”, “check the AI”. Teenagers don’t care about cafés and family businesses, and the same logic lesson after lesson quickly gets boring.</p></div>
+      <div class="case-block"><span class="case-label solution">Solution</span>
+        <p>I came up with the world of “Level 51”: the course is a game of 50 levels “built by different developers”, each with its own law — no gravity in one, no dying in another. Level 51 is empty: the student’s game goes there, and at the end of the course the world rolls credits with its title. The lessons are led by Nova with an ElevenLabs voice, while the AI sidekick Autopilot speaks only in text and is sometimes confidently wrong — so students learn to check AI. Lessons alternate three styles by topic: a terminal for debugging and reading code, an interactive film of 5–7 scenes for new ideas, a platformer for mechanics. The code on screen is the code that runs: a mini-interpreter executes the student’s code right inside the lesson.</p></div>
+      <div class="case-block"><span class="case-label result">Result</span>
+        <p>Lessons 7 and 8 are already built in the new world, in Russian and Kazakh, lesson 7 in all three styles; 48 lessons are mapped out for the whole course: 22 games, 13 terminals and 13 films. Variety is enforced by tests, not promises: neighbouring lessons never repeat a format or a hands-on action, and a bot plays every lesson to the finish on a phone screen, the way a child would.</p></div>
+      <div class="tag-row"><span>Course world &amp; script</span><span>Gamification</span><span>AI-assisted dev</span></div>
     </article>
 
   </div>
 
-  <!-- ОТЗЫВ: обратная связь по итогам запуска. Когда будет дословная цитата основателя — вставь её в testimonial-quote, убери класс testimonial--plain и верни <div class="testimonial-mark">“</div>. -->
   <div class="testimonial testimonial--plain reveal">
-    <span class="testimonial-badge">обратная связь заказчика</span>
-    <p class="testimonial-quote">Платформа Alfa Z уже в деле: школа ведёт на ней обучение, ученики проходят уроки, сдают домашние задания и копят баллы. Основатель школы принял результат и высоко оценил работу.</p>
-    <div class="testimonial-author">Alfa Z, школа программирования — по итогам запуска, сентябрь 2026</div>
+    <span class="testimonial-badge">client feedback</span>
+    <p class="testimonial-quote">The Alfa Z platform is already in use: the school runs its teaching on it, students take lessons, submit homework and earn points. The school's founder accepted the result and praised the work.</p>
+    <div class="testimonial-author">Alfa Z programming school — after launch, September 2026</div>
   </div>
 
   <div class="case-conclusion reveal">
-    <p><b>Что объединяет все кейсы:</b> увидеть точку, где пользователь (родитель или ученик) теряет интерес или застревает, и закрыть её через интерактивное решение, спроектированное и реализованное с помощью ИИ-инструментов и AI-агентов, без классической команды разработки.</p>
+    <p><b>What all the cases share:</b> find the point where the user (a parent or a student) loses interest or gets stuck, and close it with an interactive solution designed and built with AI tools and AI agents, without a classic development team.</p>
   </div>
 </section>
 
-<!-- ================= УСЛУГИ / ПРОДАЮЩИЕ ПОСТЫ ================= -->
+<div class="ribbon" aria-hidden="true"><i></i></div>
+
+<!-- ================= SERVICES ================= -->
 <section id="services">
   <div class="blob-soft" style="width:250px;height:250px;background:var(--terracotta);opacity:.3;top:-30px;left:8%;animation-delay:-2s;"></div>
   <div class="blob-soft" style="width:220px;height:220px;background:var(--blush);bottom:-40px;right:6%;animation-delay:-8s;"></div>
-  <div class="eyebrow reveal">Могу помочь с</div>
-  <h2 class="section-title reveal">Чем я <em>полезна</em></h2>
+  <div class="eyebrow reveal">Let’s make something</div>
+  <h2 class="section-title reveal">What I can do <em>for you</em></h2>
   <div class="service-grid">
     <div class="service-card reveal">
       <div class="service-num">01</div>
-      <h3>Сайт и лендинг под ключ</h3>
-      <!-- ПРАВЬ ЗДЕСЬ: цена/условия -->
-      <p>Дизайн, вёрстка, анимация и публикация — от идеи до рабочей ссылки, которую можно скинуть клиентам хоть сегодня.</p>
-      <ul class="service-list"><li>Дизайн и вёрстка без шаблонов</li><li>Адаптив под телефон, анимации, скорость</li><li>Публикация: домен, хостинг, превью для соцсетей</li></ul>
-      <div class="service-price">Стоимость и сроки — после короткого созвона</div>
+      <h3>Website or landing page, end to end</h3>
+      <p>Design, code, animation and launch: from a napkin idea to a link you’ll want to send to everyone today.</p>
+      <ul class="service-list"><li>Design and code, no templates</li><li>Mobile-first, animations, performance</li><li>Launch: domain, hosting, social previews</li></ul>
+      <div class="service-price">Price &amp; timing: after a quick chat</div>
     </div>
     <div class="service-card reveal">
       <div class="service-num">02</div>
-      <h3>Веб-платформа и личный кабинет</h3>
-      <p>Полноценный продукт с ролями, базой данных, оплатами и уведомлениями — как Alfa Z. От схемы БД и авторизации до деплоя на ваш сервер.</p>
-      <ul class="service-list"><li>Роли, авторизация, база данных</li><li>Оплаты, уведомления, отчёты</li><li>Деплой на ваш сервер, бэкапы, мониторинг ошибок</li></ul>
-      <div class="service-price">Стоимость и сроки — после короткого созвона</div>
+      <h3>Web platform or member area</h3>
+      <p>A full product with roles, a database, payments and notifications, like Alfa Z. From the DB schema and auth to deployment on your server.</p>
+      <ul class="service-list"><li>Roles, auth, database</li><li>Payments, notifications, reports</li><li>Deploy to your server, backups, error monitoring</li></ul>
+      <div class="service-price">Price &amp; timing: after a quick chat</div>
     </div>
     <div class="service-card reveal">
       <div class="service-num">03</div>
-      <h3>Интерактивные уроки и геймификация</h3>
-      <p>Мир курса, сценарий урока, логика заданий, мини-игры и прогресс — превращаю скучную теорию в то, что хочется пройти до конца.</p>
-      <ul class="service-list"><li>Уроки-игры: терминал, интерактивное кино, платформер</li><li>Мир курса, герои и озвучка уроков</li><li>Баллы, стрики, лидерборд</li></ul>
-      <div class="service-price">Стоимость и сроки — после короткого созвона</div>
+      <h3>Interactive lessons and gamification</h3>
+      <p>Course world, lesson script, task logic, mini-games and progress: I turn dull theory into something people finish.</p>
+      <ul class="service-list"><li>Lessons as games: terminal, interactive film, platformer</li><li>Course world, characters and lesson voice-over</li><li>Points, streaks, leaderboards</li></ul>
+      <div class="service-price">Price &amp; timing: after a quick chat</div>
     </div>
     <div class="service-card reveal">
       <div class="service-num">04</div>
       <h3>AI-assisted development</h3>
-      <p>Ускоряю разработку с помощью ИИ-инструментов, сохраняя полный контроль над качеством: от идеи до готового кликабельного продукта.</p>
-      <ul class="service-list"><li>Быстрые прототипы, чтобы проверить идею</li><li>Ускорение существующей команды или продукта</li><li>Тесты, документация, контроль качества</li></ul>
-      <div class="service-price">Стоимость и сроки — после короткого созвона</div>
+      <p>I speed up development with AI tools while keeping full control of quality: from idea to a clickable product.</p>
+      <ul class="service-list"><li>Fast prototypes to test an idea</li><li>Speeding up an existing team or product</li><li>Tests, documentation, quality control</li></ul>
+      <div class="service-price">Price &amp; timing: after a quick chat</div>
     </div>
   </div>
   <div class="service-note reveal">
-    Напишите пару слов о задаче — отвечу с примерной оценкой сроков и стоимости.<br>
-    <a href="https://t.me/elleaa717?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C%20%D0%AD%D0%BB%D1%8C%D0%BD%D0%B0%D1%80%D0%B0%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D0%B2%D0%B0%D1%88%D0%B5%D0%B3%D0%BE%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0-%D0%BF%D0%BE%D1%80%D1%82%D1%84%D0%BE%D0%BB%D0%B8%D0%BE.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%3A%20" class="btn btn-primary" target="_blank" rel="noopener">Обсудить проект в Telegram ✈</a>
+    Drop me two lines about your idea and I’ll come back with a rough timeline and price. No pressure, no 40-slide brief.<br>
+    <a href="https://t.me/ellea717?text=Hi%20Elnara%21%20I%20found%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project%3A%20" class="btn btn-primary" target="_blank" rel="noopener">Discuss a project on Telegram ✈</a>
   </div>
 </section>
 
-<!-- ================= КОНТАКТЫ ================= -->
+<!-- ================= CONTACT ================= -->
 <section id="contact">
   <div class="contact-card">
     <div class="blob-soft" style="width:280px;height:280px;background:var(--rose);opacity:.28;top:-70px;left:-60px;"></div>
     <div class="blob-soft" style="width:220px;height:220px;background:var(--terracotta);opacity:.22;bottom:-50px;right:-40px;animation-delay:-7s;"></div>
-    <div class="eyebrow reveal" style="justify-content:center;">На связи</div>
-    <h2 class="section-title reveal">Есть идея? <em>Пишите.</em></h2>
-    <p class="reveal" style="color:rgba(253,246,240,.65);max-width:520px;margin:0 auto;">Отвечаю быстрее всего в Telegram. Пишите про проект, сотрудничество или просто чтобы поздороваться.</p>
+    <div class="eyebrow reveal" style="justify-content:center;">Get in touch</div>
+    <h2 class="section-title reveal">Got an idea? <em>Tell me everything.</em></h2>
+    <p class="reveal" style="color:rgba(253,246,240,.65);max-width:520px;margin:0 auto;">Telegram is where I reply fastest. Projects, collabs or just a hello: all welcome, in English or Russian.</p>
     <div class="contact-links reveal">
-      <a href="https://t.me/elleaa717?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C%20%D0%AD%D0%BB%D1%8C%D0%BD%D0%B0%D1%80%D0%B0%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D0%B2%D0%B0%D1%88%D0%B5%D0%B3%D0%BE%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0-%D0%BF%D0%BE%D1%80%D1%82%D1%84%D0%BE%D0%BB%D0%B8%D0%BE.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%3A%20" target="_blank" rel="noopener" style="background:var(--rose);border-color:var(--rose);">✈ Написать в Telegram: @elleaa717</a>
+      <a href="https://t.me/ellea717?text=Hi%20Elnara%21%20I%20found%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project%3A%20" target="_blank" rel="noopener" style="background:var(--rose);border-color:var(--rose);">✈ Message me on Telegram: @ellea717</a>
       <a href="mailto:elnara.d.r02@gmail.com">✉ elnara.d.r02@gmail.com</a>
       <a href="https://github.com/elnaradr02-pixel" target="_blank" rel="noopener">⌥ GitHub</a>
     </div>
 
-    <!-- QR-код портфолио: ведёт на https://elnaradr02-pixel.github.io/ -->
+    <!-- Portfolio QR code: points to https://elnaradr02-pixel.github.io/ -->
     <div class="qr-block reveal" id="qr">
-      <a class="qr-frame" href="qr-portfolio.png" target="_blank" rel="noopener" title="Открыть QR-код крупно">
-        <img src="qr-portfolio.svg" alt="QR-код со ссылкой на портфолио elnaradr02-pixel.github.io" width="160" height="160" loading="lazy">
+      <a class="qr-frame" href="qr-portfolio.png" target="_blank" rel="noopener" title="Open the QR code full size">
+        <img src="qr-portfolio.svg" alt="QR code linking to the portfolio elnaradr02-pixel.github.io" width="160" height="160" loading="lazy">
       </a>
       <div class="qr-text">
-        <div class="qr-title">QR-код этого портфолио</div>
-        <p>Наведите камеру телефона — откроется elnaradr02-pixel.github.io. Удобно показать на встрече, добавить в резюме или на визитку.</p>
+        <div class="qr-title">QR code for this portfolio</div>
+        <p>Point your phone camera at it and elnaradr02-pixel.github.io opens. Handy for meetings, a CV or a business card.</p>
         <div class="qr-actions">
-          <a href="qr-portfolio.png" download="elnara-portfolio-qr.png">⤓ Скачать PNG</a>
-          <a href="qr-portfolio.svg" download="elnara-portfolio-qr.svg">⤓ SVG для печати</a>
+          <a href="qr-portfolio.png" download="elnara-portfolio-qr.png">⤓ Download PNG</a>
+          <a href="qr-portfolio.svg" download="elnara-portfolio-qr.svg">⤓ SVG for print</a>
         </div>
       </div>
     </div>
   </div>
 </section>
 
+<div class="ribbon" aria-hidden="true"><i></i></div>
+
+<!-- ================= GAME / ИГРА ================= -->
+<section id="game">
+  <div class="eyebrow reveal">One more thing</div>
+  <h2 class="section-title reveal">Last stop: <em>a little game</em></h2>
+  <p class="game-lead reveal">I vibe-coded it just for you. Your best score stays in this browser, so come back and beat it.</p>
+  <div class="game-wrap reveal"><div id="bit-game" data-lang="en"></div></div>
+</section>
+
 <footer>
-  <div class="signature" id="signature"><span class="dot"></span>Этот сайт сделан мной, вручную и с любовью — Эльнара, 2026</div>
-  <div class="footer-note">кликни на подпись ↑</div>
+  <div class="signature" id="signature"><span class="dot"></span>Vibe-coded with AI agents &amp; a lot of love — <span class="flourish">Elnara</span>, 2026</div>
+  <p class="footer-vibe">This site is made with vibe coding: I directed, AI agents typed, and I reviewed every line myself.</p>
+  <div class="footer-note">psst… click the signature ↑</div>
 </footer>
 
 <script src="main.js" defer></script>
+<script src="game.js" defer></script>
 </body>
 </html>
