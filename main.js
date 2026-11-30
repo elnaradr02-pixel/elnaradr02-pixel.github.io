@@ -172,3 +172,7 @@ animateConfetti();
 const signature=document.getElementById('signature');
 if(signature) signature.addEventListener('click',(e)=>{burst(e.clientX,e.clientY);});
 
+// видео в карточках работ: при «уменьшить движение» не запускаем сами, остаётся обложка
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){
+  document.querySelectorAll('video[autoplay]').forEach(v=>{v.removeAttribute('autoplay');v.pause();});
+}
