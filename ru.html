@@ -51,7 +51,6 @@
   <nav class="desktop-nav">
     <a href="#about">Обо мне</a>
     <a href="#works">Работы</a>
-    <a href="#cartoons">Мультики</a>
     <a href="#cases">Кейсы</a>
     <a href="#services">Услуги</a>
     <a href="#contact">Контакты</a>
@@ -68,7 +67,6 @@
   <button class="menu-close" id="menuClose" aria-label="Закрыть меню"><span></span><span></span></button>
   <a href="#about"><span class="heart-css" style="--hs:8px"></span>Обо мне</a>
   <a href="#works"><span class="heart-css" style="--hs:8px"></span>Работы</a>
-  <a href="#cartoons"><span class="heart-css" style="--hs:8px"></span>Мультики</a>
   <a href="#cases"><span class="heart-css" style="--hs:8px"></span>Кейсы</a>
   <a href="#services"><span class="heart-css" style="--hs:8px"></span>Услуги</a>
   <a href="#contact"><span class="heart-css" style="--hs:8px"></span>Контакты</a>
@@ -110,7 +108,7 @@
       <!-- ПРАВЬ ЗДЕСЬ: текст о себе -->
       <p>Делаю сайты и продукты с характером: снаружи нежные, внутри железобетонные. Если анимация не вызывает улыбку и не помогает понять быстрее, она не проходит кастинг.</p>
       <p>Моя самая большая любовь сейчас — учебная платформа <a href="#work-platform" class="about-link">Alfa Z</a>: Next.js и PostgreSQL под капотом, кабинеты ученика, преподавателя, куратора и админа, личные графики, баллы, оплаты и уведомления родителям.</p>
-      <p>А любимая игрушка — уроки-игры. Курс <a href="#case-3" class="about-link">«Геймдев: Уровень 51»</a> превращает каждый урок в хакерский терминал, интерактивное кино или платформер, и код ученика запускается прямо внутри. А по выходным я делаю <a href="#cartoons" class="about-link">мультики, нарисованные кодом</a>.</p>
+      <p>А любимая игрушка — уроки-игры. Курс <a href="#case-3" class="about-link">«Геймдев: Уровень 51»</a> превращает каждый урок в хакерский терминал, интерактивное кино или платформер, и код ученика запускается прямо внутри.</p>
       <p>Вайбкожу вместе с ИИ-агентами и проверяю каждую строку как на первом свидании: вежливо, но с очень высокими стандартами.</p>
     </div>
     <div class="reveal">
@@ -148,7 +146,7 @@
     <article class="work-card work-featured has-video reveal" id="work-platform">
       <div class="feat-media feat-media--video">
         <div class="feat-badge"><span class="heart-css"></span>главный проект · 2026</div>
-        <video class="feat-video" src="video/platform-ru.mp4" poster="img/platform-ru.jpg" autoplay muted loop playsinline preload="metadata" width="1600" height="1000" aria-label="Платформа Alfa Z в новом интерфейсе: вход, ученик, карта курса, куратор, админ, светлое и тёмное стекло"></video>
+        <img class="feat-video" src="img/platform-ru.jpg" alt="Платформа Alfa Z в новом интерфейсе: вход, ученик, карта курса, куратор, админ, светлое и тёмное стекло" loading="lazy" width="1600" height="1000">
       </div>
       <div class="feat-body">
         <div class="feat-kicker">Учебная платформа · уже в работе у школы</div>
@@ -203,7 +201,7 @@
 
     <div class="work-card work-wide reveal" data-tilt>
       <div class="work-media wm-shot">
-        <video class="work-shot" src="video/gamedev-level51.mp4" poster="img/gamedev-level51.jpg" autoplay muted loop playsinline preload="metadata" width="1600" height="1000" aria-label="Курс «Геймдев: Уровень 51»: кадры уроков в трёх стилях — терминал, кино и игра"></video>
+        <img class="work-shot" src="img/gamedev-level51.jpg" alt="Курс «Геймдев: Уровень 51»: кадры уроков в трёх стилях — терминал, кино и игра" loading="lazy" width="1600" height="1000">
         <div class="tag-soon">новый формат · в работе</div>
       </div>
       <div class="work-body">
@@ -219,35 +217,6 @@
     <!-- НОВАЯ РАБОТА: скопируй любую карточку выше, положи скриншот в img/ и поменяй текст и ссылки -->
 
   </div>
-</section>
-
-<div class="ribbon" aria-hidden="true"><i></i></div>
-
-<!-- ================= CARTOONS / МУЛЬТИКИ ================= -->
-<section id="cartoons">
-  <div class="blob-soft" style="width:240px;height:240px;background:var(--blush);top:4%;left:-70px;animation-delay:-3s;"></div>
-  <div class="eyebrow reveal">Мультики</div>
-  <h2 class="section-title reveal">Мультфильмы, нарисованные <em>кодом</em></h2>
-  <p class="toon-intro reveal">Без аниматоров и стоков: каждый кадр — SVG или canvas, музыка синтезирована, а домбра в «Алдаре» — программная модель щипковой струны. Голоса — ElevenLabs. На казахском, с субтитрами, вертикально для Reels и TikTok.</p>
-  <div class="toon-grid">
-    <article class="toon-card reveal">
-      <video controls preload="none" playsinline poster="img/cartoons/aldar-ep01.jpg" src="video/cartoons/aldar-ep01.mp4" aria-label="Мультфильм: Алдар Көсе в Астане: «Тон»"></video>
-      <div class="toon-body"><div class="toon-ep">Сериал · серия 1 из 8</div><h3>Алдар Көсе в Астане: «Тон»</h3><p>Хитрец из казахских сказок просыпается в современной Астане и переигрывает жадного блогера прямо в прямом эфире.</p></div>
-    </article>
-    <article class="toon-card reveal">
-      <video controls preload="none" playsinline poster="img/cartoons/aldar-ep02.jpg" src="video/cartoons/aldar-ep02.mp4" aria-label="Мультфильм: Алдар Көсе в Астане: «Денежное дерево»"></video>
-      <div class="toon-body"><div class="toon-ep">Сериал · серия 2 из 8</div><h3>Алдар Көсе в Астане: «Денежное дерево»</h3><p>Крипто-гуру банит всех, кто просит деньги назад. 14-летняя ученица Alfa Z читает код его коина вслух, а Алдар продаёт гуру денежное дерево.</p></div>
-    </article>
-    <article class="toon-card reveal">
-      <video controls preload="none" playsinline poster="img/cartoons/pixel-ep01.jpg" src="video/cartoons/pixel-ep01.mp4" aria-label="Мультфильм: Пиксель"></video>
-      <div class="toon-body"><div class="toon-ep">Сериал · серия 1 из 8</div><h3>Пиксель</h3><p>13-летний Алихан дописывает свой первый платформер в 23:47, жмёт «Запуск» — и игра загружает его самого. Выбраться можно, только доделав её изнутри до полуночного автосохранения.</p></div>
-    </article>
-    <article class="toon-card reveal">
-      <video controls preload="none" playsinline poster="img/cartoons/vibecoder.jpg" src="video/cartoons/vibecoder.mp4" aria-label="Мультфильм: Alfa Z: вайбкодер"></video>
-      <div class="toon-body"><div class="toon-ep">Короткий фильм</div><h3>Alfa Z: вайбкодер</h3><p>Рисованный фильм о подростке, который от скуки в телефоне доходит до своего бота и игры, в которую играет весь класс. Каждый штрих — canvas JavaScript, каждый звук — Web Audio.</p></div>
-    </article>
-  </div>
-  <div class="toon-tech skill-chips reveal"><span class="chip">Каждый кадр нарисован кодом</span><span class="chip">Синтезированная музыка</span><span class="chip">Голоса: ElevenLabs</span><span class="chip">Казахский с субтитрами</span><span class="chip">9:16 для Reels</span></div>
 </section>
 
 <div class="ribbon" aria-hidden="true"><i></i></div>

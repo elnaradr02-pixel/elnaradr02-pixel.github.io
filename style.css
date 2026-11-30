@@ -438,17 +438,6 @@ footer{padding:50px 6vw 70px;text-align:center;position:relative;z-index:2;}
 .footer-vibe{max-width:520px;margin:18px auto 0;font-size:.88rem;line-height:1.6;color:var(--ink-soft);}
 
 /* ===== Мультики ===== */
-.toon-intro{max-width:720px;color:var(--ink-soft);font-size:1.02rem;line-height:1.7;margin-bottom:36px;}
-.toon-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
-.toon-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;position:relative;}
-.toon-card video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#1b1426;display:block;}
-.toon-body{padding:18px 20px 22px;}
-.toon-ep{font-size:.72rem;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--rose);margin-bottom:6px;}
-.toon-body h3{font-size:1.08rem;line-height:1.25;margin-bottom:8px;}
-.toon-body p{font-size:.86rem;line-height:1.55;color:var(--ink-soft);}
-.toon-tech{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px;}
-@media (max-width:1100px){.toon-grid{grid-template-columns:repeat(2,1fr);}}
-@media (max-width:560px){.toon-grid{grid-template-columns:1fr 1fr;gap:12px;}.toon-body{padding:12px 12px 16px;}.toon-body h3{font-size:.95rem;}.toon-body p{display:none;}}
 
 /* ===== Мини-игра ===== */
 #game .game-wrap{border-radius:36px;padding:clamp(18px,4vw,44px);background-color:#fff;

@@ -49,7 +49,6 @@
   <nav class="desktop-nav">
     <a href="#about">About</a>
     <a href="#works">Work</a>
-    <a href="#cartoons">Cartoons</a>
     <a href="#cases">Cases</a>
     <a href="#services">Services</a>
     <a href="#contact">Contact</a>
@@ -66,7 +65,6 @@
   <button class="menu-close" id="menuClose" aria-label="Close menu"><span></span><span></span></button>
   <a href="#about"><span class="heart-css" style="--hs:8px"></span>About</a>
   <a href="#works"><span class="heart-css" style="--hs:8px"></span>Work</a>
-  <a href="#cartoons"><span class="heart-css" style="--hs:8px"></span>Cartoons</a>
   <a href="#cases"><span class="heart-css" style="--hs:8px"></span>Cases</a>
   <a href="#services"><span class="heart-css" style="--hs:8px"></span>Services</a>
   <a href="#contact"><span class="heart-css" style="--hs:8px"></span>Contact</a>
@@ -107,7 +105,7 @@
     <div class="about-text reveal">
       <p>I make websites and digital products with personality: soft on the outside, rock-solid on the inside. If an animation doesn’t make you smile or understand something faster, it doesn’t make the cut.</p>
       <p>My biggest love right now is the <a href="#work-platform" class="about-link">Alfa Z</a> learning platform: Next.js and PostgreSQL under the hood, dashboards for students, teachers, curators and admins, personal schedules, points, payments and parent notifications.</p>
-      <p>My favourite toy: lessons that play like games. The <a href="#case-3" class="about-link">“Gamedev: Level 51”</a> course turns every lesson into a hacker terminal, an interactive film or a platformer, and the student’s own code runs right inside it. On weekends I make <a href="#cartoons" class="about-link">cartoons drawn in code</a>.</p>
+      <p>My favourite toy: lessons that play like games. The <a href="#case-3" class="about-link">“Gamedev: Level 51”</a> course turns every lesson into a hacker terminal, an interactive film or a platformer, and the student’s own code runs right inside it.</p>
       <p>I vibe-code with AI agents and review every line like it’s a first date: politely, but with very high standards.</p>
     </div>
     <div class="reveal">
@@ -144,7 +142,7 @@
     <article class="work-card work-featured has-video reveal" id="work-platform">
       <div class="feat-media feat-media--video">
         <div class="feat-badge"><span class="heart-css"></span>flagship project · 2026</div>
-        <video class="feat-video" src="video/platform-en.mp4" poster="img/platform-en.jpg" autoplay muted loop playsinline preload="metadata" width="1600" height="1000" aria-label="Alfa Z Platform in the new interface: sign-in, student, course map, curator, admin, light and dark glass"></video>
+        <img class="feat-video" src="img/platform-en.jpg" alt="Alfa Z Platform in the new interface: sign-in, student, course map, curator, admin, light and dark glass" loading="lazy" width="1600" height="1000">
       </div>
       <div class="feat-body">
         <div class="feat-kicker">Learning platform · live and in use</div>
@@ -199,7 +197,7 @@
 
     <div class="work-card work-wide reveal" data-tilt>
       <div class="work-media wm-shot">
-        <video class="work-shot" src="video/gamedev-level51-en.mp4" poster="img/gamedev-level51-en.jpg" autoplay muted loop playsinline preload="metadata" width="1600" height="1000" aria-label="“Gamedev: Level 51” course: lesson frames in three styles — terminal, film and game"></video>
+        <img class="work-shot" src="img/gamedev-level51-en.jpg" alt="“Gamedev: Level 51” course: lesson frames in three styles — terminal, film and game" loading="lazy" width="1600" height="1000">
         <div class="tag-soon">new format · in progress</div>
       </div>
       <div class="work-body">
@@ -213,35 +211,6 @@
     </div>
 
   </div>
-</section>
-
-<div class="ribbon" aria-hidden="true"><i></i></div>
-
-<!-- ================= CARTOONS / МУЛЬТИКИ ================= -->
-<section id="cartoons">
-  <div class="blob-soft" style="width:240px;height:240px;background:var(--blush);top:4%;left:-70px;animation-delay:-3s;"></div>
-  <div class="eyebrow reveal">Cartoons</div>
-  <h2 class="section-title reveal">Cartoons drawn <em>entirely in code</em></h2>
-  <p class="toon-intro reveal">No animators, no stock footage: every frame is SVG or canvas, the music is synthesised, and the dombra in “Aldar” is a physical model of a plucked string. Voices by ElevenLabs. In Kazakh, with subtitles, vertical for Reels and TikTok.</p>
-  <div class="toon-grid">
-    <article class="toon-card reveal">
-      <video controls preload="none" playsinline poster="img/cartoons/aldar-ep01.jpg" src="video/cartoons/aldar-ep01.mp4" aria-label="Cartoon: Aldar Köse in Astana: “The Coat”"></video>
-      <div class="toon-body"><div class="toon-ep">Series · episode 1 of 8</div><h3>Aldar Köse in Astana: “The Coat”</h3><p>The trickster from Kazakh folk tales wakes up in modern Astana and out-smarts a greedy blogger live on stream.</p></div>
-    </article>
-    <article class="toon-card reveal">
-      <video controls preload="none" playsinline poster="img/cartoons/aldar-ep02.jpg" src="video/cartoons/aldar-ep02.mp4" aria-label="Cartoon: Aldar Köse in Astana: “The Money Tree”"></video>
-      <div class="toon-body"><div class="toon-ep">Series · episode 2 of 8</div><h3>Aldar Köse in Astana: “The Money Tree”</h3><p>A crypto guru bans everyone who asks for a refund. A 14-year-old Alfa Z student reads his coin’s code out loud, and Aldar sells him a money tree.</p></div>
-    </article>
-    <article class="toon-card reveal">
-      <video controls preload="none" playsinline poster="img/cartoons/pixel-ep01.jpg" src="video/cartoons/pixel-ep01.mp4" aria-label="Cartoon: Pixel"></video>
-      <div class="toon-body"><div class="toon-ep">Series · episode 1 of 8</div><h3>Pixel</h3><p>Alikhan, 13, finishes his first platformer at 23:47, hits Run, and the game loads him. Now he has to finish it from the inside before the midnight autosave.</p></div>
-    </article>
-    <article class="toon-card reveal">
-      <video controls preload="none" playsinline poster="img/cartoons/vibecoder.jpg" src="video/cartoons/vibecoder.mp4" aria-label="Cartoon: Alfa Z: the vibe coder"></video>
-      <div class="toon-body"><div class="toon-ep">Short film</div><h3>Alfa Z: the vibe coder</h3><p>A hand-inked film about a bored teen who builds his first bot and ends up with the whole class playing his game. Every stroke is canvas JavaScript, every sound is Web Audio.</p></div>
-    </article>
-  </div>
-  <div class="toon-tech skill-chips reveal"><span class="chip">Every frame drawn in code</span><span class="chip">Synthesised music</span><span class="chip">Voices: ElevenLabs</span><span class="chip">Kazakh with subtitles</span><span class="chip">9:16 for Reels</span></div>
 </section>
 
 <div class="ribbon" aria-hidden="true"><i></i></div>
